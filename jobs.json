@@ -1,6 +1,6 @@
 {
- "updated": "December 2, 2026",
- "updatedAt": "2026-12-02T11:16:52Z",
+ "updated": "December 3, 2026",
+ "updatedAt": "2026-12-03T11:18:23Z",
  "sources": [
   "Greenhouse",
   "Lever",
@@ -29,8 +29,8 @@
    "url": "https://job-boards.greenhouse.io/appian/jobs/7560321",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:23Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:33Z"
   },
   {
    "title": "Sales Development Representative",
@@ -53,8 +53,8 @@
    "url": "https://job-boards.greenhouse.io/greenlightguru/jobs/4676806007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:23Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:33Z"
   },
   {
    "title": "Marketing Coordinator, Events",
@@ -77,8 +77,8 @@
    "url": "https://job-boards.greenhouse.io/opensesame/jobs/8099058?gh_jid=8099058",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:23Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:33Z"
   },
   {
    "title": "Marketing Operations Coordinator",
@@ -101,8 +101,8 @@
    "url": "https://job-boards.greenhouse.io/ylopo/jobs/6179907004",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:23Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:33Z"
   },
   {
    "title": "Marketing Associate",
@@ -125,8 +125,8 @@
    "url": "https://jobs.lever.co/hive/afc477f8-d993-4eb2-887e-c64d8e6546c3",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:23Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:33Z"
   },
   {
    "title": "Financial Analyst",
@@ -149,8 +149,8 @@
    "url": "https://job-boards.greenhouse.io/tegnainc/jobs/5140770007?gh_jid=5140770007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:54Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:51Z"
   },
   {
    "title": "2027 Summer Marketing Internships",
@@ -173,8 +173,8 @@
    "url": "https://job-boards.greenhouse.io/hasbro/jobs/4424981009",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:23Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:33Z"
   },
   {
    "title": "2027 Summer Intern Program (New York)",
@@ -196,31 +196,8 @@
    "url": "https://job-boards.greenhouse.io/sothebys/jobs/6212456004",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:23Z"
-  },
-  {
-   "title": "Business Operations Internship, Summer 2027",
-   "company": "Perpay",
-   "location": "Philadelphia, PA",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Operations",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "written communication",
-    "verbal communication",
-    "attention to detail",
-    "customer success"
-   ],
-   "summary": "Supports a fintech's business operations team across approvals, e-commerce operations, payments reconciliation and customer success.",
-   "url": "https://job-boards.greenhouse.io/perpay/jobs/4097884007",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:23Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:33Z"
   },
   {
    "title": "Talent Acquisition Coordinator",
@@ -243,8 +220,8 @@
    "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/5978783004",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:23Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:33Z"
   },
   {
    "title": "Account Coordinator, Real Estate",
@@ -267,8 +244,8 @@
    "url": "https://job-boards.greenhouse.io/orchestra/jobs/8827701002",
    "source": "Greenhouse",
    "sponsorship": "Offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:48Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:51Z"
   },
   {
    "title": "Sales Development Representative (API / CPaaS)",
@@ -291,8 +268,8 @@
    "url": "https://job-boards.greenhouse.io/vonage/jobs/8746217002",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:05Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:51Z"
   },
   {
    "title": "Impiricus Intern",
@@ -315,8 +292,8 @@
    "url": "https://job-boards.greenhouse.io/impiricus/jobs/5324077008",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:05Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:51Z"
   },
   {
    "title": "Global Operations Associate",
@@ -339,8 +316,8 @@
    "url": "https://job-boards.greenhouse.io/flexport/jobs/7450530",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:05Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:10Z"
   },
   {
    "title": "Customs Associate",
@@ -362,8 +339,8 @@
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8263427",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:05Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:27Z"
   },
   {
    "title": "Entry Level Business Development Representative",
@@ -386,8 +363,8 @@
    "url": "https://jobs.lever.co/bisnow/a95dd292-ddb4-4ad6-b249-7d7507c87487",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:48Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:51Z"
   },
   {
    "title": "Entry Level Business Development Representative",
@@ -410,8 +387,8 @@
    "url": "https://jobs.lever.co/bisnow/222a67d9-75c0-4617-bfdf-aeee97809ba6",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:48Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:51Z"
   },
   {
    "title": "Marketing Coordinator - Email Marketing",
@@ -434,8 +411,8 @@
    "url": "https://jobs.lever.co/bisnow/e7b359a7-6cc8-4bdb-8e15-7d57b2ac1417",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:05Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:51Z"
   },
   {
    "title": "Account Coordinator",
@@ -457,8 +434,8 @@
    "url": "https://jobs.lever.co/bamko/ac336754-73c2-4db3-94cd-004138555556",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:05Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:51Z"
   },
   {
    "title": "Regional Sales Representative",
@@ -481,8 +458,8 @@
    "url": "https://jobs.lever.co/bamko/034d843a-cd17-4ecc-84f9-be6a2cc6228b",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:05Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:51Z"
   },
   {
    "title": "KIP Spring 2027 - Programs Outreach Intern - Foundation for Economic Education",
@@ -505,8 +482,8 @@
    "url": "https://jobs.lever.co/standtogether/b46a3ae5-18a1-40e3-ba75-a97fb42bf3dd",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:05Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:11:51Z"
   },
   {
    "title": "KIP Spring 2027 - Marketing Intern - Competitive Enterprise Institute",
@@ -529,8 +506,8 @@
    "url": "https://jobs.lever.co/standtogether/b57f2be3-1bd6-4656-bbac-bd3c5251d870",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:20Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:10Z"
   },
   {
    "title": "KIP Spring 2027 - Finance and Accounting Intern - American Legislative Exchange Council",
@@ -552,8 +529,8 @@
    "url": "https://jobs.lever.co/standtogether/c34d2487-b73c-403b-8a57-3287c12cafe7",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:20Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:10Z"
   },
   {
    "title": "Sales Intern - Summer 2027",
@@ -576,8 +553,8 @@
    "url": "https://job-boards.greenhouse.io/tanium/jobs/8180996",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:20Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:10Z"
   },
   {
    "title": "Summer Analyst 2027",
@@ -599,8 +576,8 @@
    "url": "https://job-boards.greenhouse.io/bvpanalyst/jobs/4633431005",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:20Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:10Z"
   },
   {
    "title": "Spring 2027 Global Planning & Logistics Co-op (Jan - July 2027)",
@@ -623,8 +600,8 @@
    "url": "https://job-boards.greenhouse.io/hasbro/jobs/4456744009",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:20Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:10Z"
   },
   {
    "title": "Accountant",
@@ -647,8 +624,8 @@
    "url": "https://job-boards.greenhouse.io/hasbro/jobs/4400793009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:36Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:27Z"
   },
   {
    "title": "Partnership Success Associate",
@@ -671,8 +648,8 @@
    "url": "https://jobs.lever.co/standtogether/b61cbc51-8857-493a-bf85-3770062c08d8",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:20Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:10Z"
   },
   {
    "title": "Patient Care Coordinator",
@@ -695,8 +672,8 @@
    "url": "https://job-boards.greenhouse.io/specialty1/jobs/4693318006",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:20Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:10Z"
   },
   {
    "title": "Clinical Research Coordinator I/II/III Opportunities",
@@ -719,8 +696,8 @@
    "url": "https://job-boards.greenhouse.io/headlandsresearch/jobs/4194529009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:20Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:10Z"
   },
   {
    "title": "Scheduling Coordinator (Atlanta)",
@@ -743,8 +720,8 @@
    "url": "https://job-boards.greenhouse.io/ennoblecare/jobs/4718368006",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:36Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:27Z"
   },
   {
    "title": "Medical Assistant",
@@ -768,8 +745,8 @@
    "url": "https://job-boards.greenhouse.io/georgiadermatology/jobs/5203245007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:36Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:27Z"
   },
   {
    "title": "Research Assistant",
@@ -792,8 +769,8 @@
    "url": "https://job-boards.greenhouse.io/careaccess/jobs/4396289009",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:36Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:27Z"
   },
   {
    "title": "Research Technician",
@@ -816,8 +793,8 @@
    "url": "https://job-boards.greenhouse.io/integralmolecular/jobs/4176412008",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:36Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:27Z"
   },
   {
    "title": "Entry Level Engineers/Scientists/Chemists/Technicians",
@@ -840,8 +817,8 @@
    "url": "https://jobs.lever.co/erg/e1c34ead-a5f9-4d6d-b686-7d347f2051ae",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:36Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:10Z"
   },
   {
    "title": "Entry Level Environmental Engineer/Scientist 2026/2027 Career Fair",
@@ -864,8 +841,8 @@
    "url": "https://jobs.lever.co/erg/a43d3070-1dda-4e92-894c-cb2ae7bd7c64",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:36Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:27Z"
   },
   {
    "title": "Editorial Assistant",
@@ -888,8 +865,8 @@
    "url": "https://job-boards.greenhouse.io/tpreducationllc/jobs/4433142009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:36Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:44Z"
   },
   {
    "title": "Editorial Assistant, The Cut",
@@ -912,8 +889,8 @@
    "url": "https://job-boards.greenhouse.io/voxmedia/jobs/8142730",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:36Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:44Z"
   },
   {
    "title": "Research Assistant/Research Analyst, Regulatory Affairs and Legal Research",
@@ -936,8 +913,8 @@
    "url": "https://job-boards.greenhouse.io/democracyforward/jobs/5418228008",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:53Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:44Z"
   },
   {
    "title": "Collegiate Associates Program",
@@ -960,8 +937,8 @@
    "url": "https://job-boards.greenhouse.io/manhattaninstituteforpolicyresearchinc/jobs/4001718009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:53Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:44Z"
   },
   {
    "title": "KIP Spring 2027 - Policy Intern - Fulcrum Foundation",
@@ -983,8 +960,8 @@
    "url": "https://jobs.lever.co/standtogether/a78902b9-772b-478e-8cc6-6903c9f5b5d3",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:53Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:27Z"
   },
   {
    "title": "KIP Spring 2027 - Economic Research Intern - Fulcrum Foundation",
@@ -1007,8 +984,8 @@
    "url": "https://jobs.lever.co/standtogether/f5e17e1b-76fa-4a0f-a719-149c6b8c6c5f",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:53Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:27Z"
   },
   {
    "title": "KIP Spring 2027 - Policy Team Intern - Ballotpedia",
@@ -1031,8 +1008,8 @@
    "url": "https://jobs.lever.co/standtogether/288402bf-ea7f-4141-8f30-0e4bf2920ce5",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:53Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:27Z"
   },
   {
    "title": "KIP Spring 2027 - FEE in the Classroom North America Intern - Foundation for Economic Education",
@@ -1055,8 +1032,8 @@
    "url": "https://jobs.lever.co/standtogether/cebe0a41-f711-4c99-b64d-44d193b4f76f",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:53Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:44Z"
   },
   {
    "title": "KIP Spring 2027 - Programs Logistics Intern - Foundation for Economic Education",
@@ -1079,8 +1056,8 @@
    "url": "https://jobs.lever.co/standtogether/92af3ee6-eef5-4620-9942-1b8269d5f690",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:53Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:44Z"
   },
   {
    "title": "KIP Spring 2027 - Digital Communications Intern - R Street Institute",
@@ -1103,8 +1080,8 @@
    "url": "https://jobs.lever.co/standtogether/e9825a41-6736-42dc-af11-13b2ae661010",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:53Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:44Z"
   },
   {
    "title": "KIP Spring 2027 - Communications/Media Intern - Citizens Against Government Waste",
@@ -1126,8 +1103,8 @@
    "url": "https://jobs.lever.co/standtogether/e5af5347-0887-41f5-8693-79a2d8299283",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:10Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:44Z"
   },
   {
    "title": "Operations Coordinator",
@@ -1150,8 +1127,8 @@
    "url": "https://job-boards.greenhouse.io/successacademycharterschool/jobs/5067252008",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:53Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:44Z"
   },
   {
    "title": "School Operations Coordinator",
@@ -1174,8 +1151,8 @@
    "url": "https://jobs.lever.co/kippsocal/c9677c0d-c3b4-484f-a471-d914ab573e63",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:10Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:12:44Z"
   },
   {
    "title": "Partner Education Specialist",
@@ -1198,8 +1175,8 @@
    "url": "https://jobs.lever.co/ellevationeducation/0c227973-c20c-4821-988c-1403d5e93f5a",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:10Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:02Z"
   },
   {
    "title": "Events Coordinator (Internal Events)",
@@ -1222,8 +1199,8 @@
    "url": "https://job-boards.greenhouse.io/engine/jobs/7989976003",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:10Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:02Z"
   },
   {
    "title": "Logistics Coordinator - West Center",
@@ -1246,8 +1223,8 @@
    "url": "https://job-boards.greenhouse.io/itslogisticsllc/jobs/4035483008",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:10Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:02Z"
   },
   {
    "title": "Associate, Inbound Operations",
@@ -1270,8 +1247,8 @@
    "url": "https://job-boards.greenhouse.io/brooklinen/jobs/7630171",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:10Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:02Z"
   },
   {
    "title": "Logistics & Inventory Associate",
@@ -1294,8 +1271,8 @@
    "url": "https://jobs.lever.co/teleo/f27173b7-9f43-4a70-877d-5cec4872a98e",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:10Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:02Z"
   },
   {
    "title": "Software Engineer (New Grad Program)",
@@ -1319,8 +1296,8 @@
    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:10Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:02Z"
   },
   {
    "title": "Software Engineer (New Grad Summer 2027)",
@@ -1343,8 +1320,8 @@
    "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895902003",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:10Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:02Z"
   },
   {
    "title": "Software Engineer - New Grad",
@@ -1367,8 +1344,8 @@
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:25Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:02Z"
   },
   {
    "title": "Software Engineer - New Grad",
@@ -1391,8 +1368,8 @@
    "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:25Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:19Z"
   },
   {
    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
@@ -1415,8 +1392,8 @@
    "url": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:25Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:02Z"
   },
   {
    "title": "Software Engineer, New Grad - Query Engines",
@@ -1439,8 +1416,8 @@
    "url": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:25Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:02Z"
   },
   {
    "title": "Software Engineer, New Grad",
@@ -1464,8 +1441,8 @@
    "url": "https://job-boards.greenhouse.io/perpay/jobs/4034578007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:25Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:19Z"
   },
   {
    "title": "Software Engineer, Intern (Summer 2027)",
@@ -1488,8 +1465,8 @@
    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4595665005",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:25Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:19Z"
   },
   {
    "title": "Software Engineer Intern — Summer 2027",
@@ -1512,8 +1489,8 @@
    "url": "https://job-boards.greenhouse.io/gallup/jobs/4395897009",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:25Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:19Z"
   },
   {
    "title": "2027 Software Engineer Intern",
@@ -1536,8 +1513,8 @@
    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:25Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:19Z"
   },
   {
    "title": "Software Engineer Intern (Winter 2027)",
@@ -1560,8 +1537,8 @@
    "url": "https://job-boards.greenhouse.io/figma/jobs/6131089004?gh_jid=6131089004",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:41Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:19Z"
   },
   {
    "title": "Summer 2027 Software Engineering Intern",
@@ -1584,8 +1561,8 @@
    "url": "https://job-boards.greenhouse.io/pdtpartners/jobs/8077685",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:41Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:19Z"
   },
   {
    "title": "Weather Science Intern",
@@ -1608,8 +1585,8 @@
    "url": "https://job-boards.greenhouse.io/theweathercompany/jobs/5209679007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:41Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:19Z"
   },
   {
    "title": "Data Science Internship, Summer 2027",
@@ -1633,8 +1610,8 @@
    "url": "https://job-boards.greenhouse.io/perpay/jobs/4076978007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:41Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:43Z"
   },
   {
    "title": "Data Science - Intern (Summer 2027)",
@@ -1657,8 +1634,8 @@
    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:58Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:43Z"
   },
   {
    "title": "Data Analyst / Associate Data Scientist",
@@ -1681,8 +1658,8 @@
    "url": "https://job-boards.greenhouse.io/integra/jobs/5083082008",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:41Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:43Z"
   },
   {
    "title": "Associate ServiceNow Developer",
@@ -1704,8 +1681,8 @@
    "url": "https://jobs.lever.co/thinkahead/a599a882-b8af-41b3-82d0-a72dc58524c7",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:41Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:19Z"
   },
   {
    "title": "Associate Observability Engineer",
@@ -1728,8 +1705,8 @@
    "url": "https://jobs.lever.co/thinkahead/fbeffe7b-b0d5-4158-91e4-30e09e5c4166",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:41Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:19Z"
   },
   {
    "title": "Associate Network Engineer",
@@ -1752,8 +1729,8 @@
    "url": "https://jobs.lever.co/thinkahead/ce3a5516-c17a-42de-ba8c-58fe091f59ef",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:41Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:43Z"
   },
   {
    "title": "Associate Security Engineer",
@@ -1776,8 +1753,8 @@
    "url": "https://jobs.lever.co/thinkahead/aba3178d-817b-424e-beb3-9639d5a1970a",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:58Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:43Z"
   },
   {
    "title": "IS and Cyber Security Professional – Entry (AFIN Reporting Cell - NDCI - ESI)",
@@ -1799,8 +1776,8 @@
    "url": "https://jobs.lever.co/cwsc/27846583-e5c8-41f9-b84c-dcefe578e685",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:58Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:43Z"
   },
   {
    "title": "Network Operations Center Technician I - Monitoring Cell (Sensor)",
@@ -1823,8 +1800,8 @@
    "url": "https://jobs.lever.co/cwsc/599020b5-4ed4-4460-b6dc-ada3327589cd",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:58Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:43Z"
   },
   {
    "title": "QA / Test Automation Engineer",
@@ -1847,8 +1824,8 @@
    "url": "https://jobs.lever.co/pingwind/8ce9f947-761d-40d6-bc42-65ba2369db4a",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:58Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:13:43Z"
   },
   {
    "title": "Product Design Intern - Summer 2027",
@@ -1870,8 +1847,8 @@
    "url": "https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:48Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:13Z"
   },
   {
    "title": "Summer 2027: Product Design Intern",
@@ -1894,8 +1871,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/0b593144-07c5-45be-b979-6c37879e6300/application",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:05Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:13Z"
   },
   {
    "title": "Product Design Intern (2027)",
@@ -1917,8 +1894,8 @@
    "url": "https://job-boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:58Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:50Z"
   },
   {
    "title": "Product Design Intern — Summer 2027",
@@ -1940,8 +1917,8 @@
    "url": "https://job-boards.greenhouse.io/gallup/jobs/4394610009",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:58Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:50Z"
   },
   {
    "title": "Jr. Online Graphic Designer",
@@ -1964,8 +1941,8 @@
    "url": "https://jobs.lever.co/webfx/93f0546c-11a3-4366-b6fd-510b40a586e2",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:58Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:50Z"
   },
   {
    "title": "Bilingual Patient Access Associate (English and Spanish)",
@@ -1988,8 +1965,8 @@
    "url": "https://jobs.lever.co/ppse/4a9840b9-4987-4229-ac03-6eda192b3555",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:58Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:50Z"
   },
   {
    "title": "Patient Access Center Associate",
@@ -2012,8 +1989,8 @@
    "url": "https://jobs.lever.co/ppse/f12312a0-ceb4-4aa8-bb24-3d89ffd3f191",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:13Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:50Z"
   },
   {
    "title": "Accounting and Finance Recruiter",
@@ -2036,8 +2013,8 @@
    "url": "https://job-boards.greenhouse.io/vaco/jobs/7575695003",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:13Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:50Z"
   },
   {
    "title": "Full Desk Accounting and Finance Recruiter",
@@ -2060,8 +2037,8 @@
    "url": "https://job-boards.greenhouse.io/vaco/jobs/7539234003",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:13Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:50Z"
   },
   {
    "title": "Assistant Teacher (Assistant Guide)",
@@ -2084,8 +2061,8 @@
    "url": "https://job-boards.greenhouse.io/guidepostmontessori/jobs/8315073",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:13Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:50Z"
   },
   {
    "title": "Talent Acquisition Coordinator",
@@ -2108,8 +2085,8 @@
    "url": "https://job-boards.greenhouse.io/mdcapitalpremierbilling/jobs/4234031009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:13Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:50Z"
   },
   {
    "title": "Forbes Fellowship",
@@ -2132,8 +2109,8 @@
    "url": "https://job-boards.greenhouse.io/forbes/jobs/5197136004",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:13Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:50Z"
   },
   {
    "title": "Service Agent, Patient Care Coordinator",
@@ -2156,8 +2133,8 @@
    "url": "https://jobs.ashbyhq.com/talkiatry/700e4891-98a0-4915-ae8b-99a50365b93f",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:20Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:09Z"
   },
   {
    "title": "US Program Associate",
@@ -2180,8 +2157,8 @@
    "url": "https://job-boards.greenhouse.io/givedirectly/jobs/4734118005",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:13Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:09Z"
   },
   {
    "title": "Marketing Strategic Projects Intern",
@@ -2204,8 +2181,8 @@
    "url": "https://job-boards.greenhouse.io/gassouth/jobs/8247609",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:13Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:09Z"
   },
   {
    "title": "Spring Junior Analyst Co-Op",
@@ -2228,8 +2205,8 @@
    "url": "https://job-boards.greenhouse.io/gassouth/jobs/8247655",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:29Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:09Z"
   },
   {
    "title": "Summer Analyst Intern",
@@ -2252,8 +2229,8 @@
    "url": "https://job-boards.greenhouse.io/gassouth/jobs/8247586",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:44Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:09Z"
   },
   {
    "title": "Commodity Supply Analyst I",
@@ -2275,8 +2252,8 @@
    "url": "https://job-boards.greenhouse.io/gassouth/jobs/8318766",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:00Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:09Z"
   },
   {
    "title": "Business Development Representative",
@@ -2298,8 +2275,8 @@
    "url": "https://jobs.lever.co/greenlight/0cad9e47-c7e8-4ce6-8e62-9afb17a04ed0",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:13Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:09Z"
   },
   {
    "title": "Business Development Rep II",
@@ -2321,8 +2298,8 @@
    "url": "https://job-boards.greenhouse.io/onetrust/jobs/8074385",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:29Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:09Z"
   },
   {
    "title": "Junior Design Intern",
@@ -2345,8 +2322,8 @@
    "url": "https://job-boards.greenhouse.io/pursuit/jobs/7991738",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:29Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:09Z"
   },
   {
    "title": "Designer",
@@ -2369,8 +2346,8 @@
    "url": "https://job-boards.greenhouse.io/dorsia/jobs/5173121007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:29Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:09Z"
   },
   {
    "title": "Research Associate I/II",
@@ -2392,8 +2369,8 @@
    "url": "https://job-boards.greenhouse.io/freenome/jobs/8637437002",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:29Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:27Z"
   },
   {
    "title": "IT Support Associate",
@@ -2416,8 +2393,8 @@
    "url": "https://job-boards.greenhouse.io/ohalogenetics/jobs/4744361005",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:29Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:27Z"
   },
   {
    "title": "Sales Development Representative (SDR)",
@@ -2440,8 +2417,8 @@
    "url": "https://jobs.lever.co/finquery/763b1be4-025b-4289-a8d4-ec0727fa7a78",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:29Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:27Z"
   },
   {
    "title": "Account Specialist",
@@ -2464,8 +2441,8 @@
    "url": "https://job-boards.greenhouse.io/callrail/jobs/8249103",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:29Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:27Z"
   },
   {
    "title": "Customer Service Specialist, Tier 2",
@@ -2488,8 +2465,8 @@
    "url": "https://jobs.lever.co/greenlight/e77f45da-2d57-4647-ba1f-0b3f1a28d421",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:29Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:27Z"
   },
   {
    "title": "Junior Office Manager",
@@ -2512,8 +2489,8 @@
    "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5251766007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:44Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:27Z"
   },
   {
    "title": "KIP Spring 2027 - Education Entrepreneurship Lab Intern",
@@ -2536,8 +2513,8 @@
    "url": "https://jobs.lever.co/standtogether/86ebdcec-ebf6-4a32-96bb-9a0ee0f75bbe",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:44Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:27Z"
   },
   {
    "title": "KIP Spring 2027 - Hackathons Intern",
@@ -2560,8 +2537,8 @@
    "url": "https://jobs.lever.co/standtogether/ae52eb2b-0732-4e50-9b31-97d837182afe",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:44Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:27Z"
   },
   {
    "title": "People Operations Coordinator",
@@ -2584,8 +2561,8 @@
    "url": "https://job-boards.greenhouse.io/greenthumbindustries/jobs/7232991",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:44Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:27Z"
   },
   {
    "title": "Customer Operations & Logistics Coordinator, Tampa",
@@ -2608,8 +2585,8 @@
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5191759007",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:44Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:27Z"
   },
   {
    "title": "Business Development Associate",
@@ -2632,8 +2609,8 @@
    "url": "https://job-boards.greenhouse.io/axios/jobs/8157808",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:44Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:46Z"
   },
   {
    "title": "Patient Care Coordinator",
@@ -2656,8 +2633,8 @@
    "url": "https://job-boards.greenhouse.io/specialty1/jobs/4703078006",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:44Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:46Z"
   },
   {
    "title": "KIP Spring 2027 - Marketing and Communications Intern - Atlas Network",
@@ -2680,8 +2657,8 @@
    "url": "https://jobs.lever.co/standtogether/b073f8d5-799b-4402-96fc-ca2a0b0e1ecd",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:44Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:46Z"
   },
   {
    "title": "Associate Software Engineer - 2027 Start Dates",
@@ -2704,8 +2681,8 @@
    "url": "https://jobs.lever.co/veeva/52ba79af-1086-457d-b5d2-8e184f111ffd",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:44Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:46Z"
   },
   {
    "title": "Software Engineering Intern (Spring 2027)",
@@ -2728,8 +2705,8 @@
    "url": "https://job-boards.greenhouse.io/rendezvousrobotics/jobs/4329122009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:00Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:46Z"
   },
   {
    "title": "Operations Research Intern (PhD), Summer 2027",
@@ -2753,8 +2730,8 @@
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8273965",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:00Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:46Z"
   },
   {
    "title": "Summer 2027: Software Engineering Intern",
@@ -2777,8 +2754,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/855d22a3-f15e-49f6-854c-29e505653efa/application?embed=true",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:36Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:13Z"
   },
   {
    "title": "Ground Software Engineering Intern (Summer 2027)",
@@ -2801,8 +2778,8 @@
    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5266679007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:00Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:46Z"
   },
   {
    "title": "Software Engineering Intern (HIL) - Spring/Summer 2027",
@@ -2825,8 +2802,8 @@
    "url": "https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:00Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:46Z"
   },
   {
    "title": "Software Engineering Intern (Command & Control) - Spring/Summer 2027",
@@ -2849,8 +2826,8 @@
    "url": "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:00Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:46Z"
   },
   {
    "title": "SOC Support Specialist - West Coast Weekend Shift",
@@ -2873,8 +2850,8 @@
    "url": "https://job-boards.greenhouse.io/huntress/jobs/7329255003",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:00Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:15:46Z"
   },
   {
    "title": "Research Associate, Antibody Development",
@@ -2897,8 +2874,8 @@
    "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/4744558007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:00Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:04Z"
   },
   {
    "title": "2027 Supply Chain Intern",
@@ -2922,8 +2899,8 @@
    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5255827007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:16Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:04Z"
   },
   {
    "title": "Business Development Associate",
@@ -2946,8 +2923,8 @@
    "url": "https://job-boards.greenhouse.io/geotab/jobs/5436966008",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:16Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:04Z"
   },
   {
    "title": "Software Engineer Intern - Summer 2027",
@@ -2970,8 +2947,8 @@
    "url": "https://jobs.lever.co/belvederetrading/10746b3d-1760-4573-9b63-b93f5a5e4fc0",
    "source": "Lever",
    "sponsorship": "Offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:00Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:04Z"
   },
   {
    "title": "Health Center Associate I",
@@ -2994,8 +2971,8 @@
    "url": "https://jobs.lever.co/ppse/55b90664-1e74-4eba-90f1-c4a35a2e40c6",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:00Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:04Z"
   },
   {
    "title": "2027 Claude Corps Fellow",
@@ -3018,8 +2995,8 @@
    "url": "https://job-boards.greenhouse.io/claudecorps/jobs/4402649009",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:16Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:04Z"
   },
   {
    "title": "Software Internship-2027",
@@ -3042,8 +3019,8 @@
    "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:16Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:04Z"
   },
   {
    "title": "Supply Chain Intern - Spring/Summer 2027",
@@ -3066,8 +3043,8 @@
    "url": "https://jobs.lever.co/hermeus/17a0b249-c6c4-4361-ab9c-1aa7c4472591",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:16Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:04Z"
   },
   {
    "title": "Manufacturing Engineering Intern - Spring/Summer 2027",
@@ -3090,8 +3067,8 @@
    "url": "https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:16Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:04Z"
   },
   {
    "title": "Marketing Associate | Graduate Leadership Program",
@@ -3114,8 +3091,8 @@
    "url": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8384029002",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:16Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:04Z"
   },
   {
    "title": "Campus AI & Automation Associate - ATL",
@@ -3138,8 +3115,8 @@
    "url": "https://jobs.lever.co/Aprio/9d2bacac-b74e-46ba-8fd3-ad3abb8b1378",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:16Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:24Z"
   },
   {
    "title": "Aprio 2028 Internship Application - Tax/Audit - Atlanta, GA",
@@ -3162,8 +3139,8 @@
    "url": "https://jobs.lever.co/Aprio/4ee92227-eb0c-4cca-a353-434776218f8f",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:16Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:24Z"
   },
   {
    "title": "Training and Experience Coordinator",
@@ -3186,8 +3163,8 @@
    "url": "https://jobs.lever.co/ppse/0219d988-f744-428c-9c23-9a294cafd7eb",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:33Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:24Z"
   },
   {
    "title": "2027 Summer Insurance Internship",
@@ -3209,8 +3186,8 @@
    "url": "https://job-boards.greenhouse.io/jencapinc/jobs/5198365007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:33Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:43Z"
   },
   {
    "title": "2027 Summer News Intern | Multiple Locations",
@@ -3233,8 +3210,8 @@
    "url": "https://job-boards.greenhouse.io/tegnainc/jobs/5249414007?gh_jid=5249414007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:33Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:24Z"
   },
   {
    "title": "HFA Internship 2027",
@@ -3257,8 +3234,8 @@
    "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5283228007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:54Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:17:10Z"
   },
   {
    "title": "Entry Level 3D Drafter (#3059)",
@@ -3281,8 +3258,8 @@
    "url": "https://jobs.lever.co/wadetrim/d7551f38-de8d-4d55-89e9-bc54d17cd435",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:33Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:24Z"
   },
   {
    "title": "Donor Organizing - Program Associate",
@@ -3305,8 +3282,8 @@
    "url": "https://job-boards.greenhouse.io/northstarfund/jobs/6161903004",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:33Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:24Z"
   },
   {
    "title": "Assistant Superintendent (New Grad 2027)",
@@ -3329,8 +3306,8 @@
    "url": "https://job-boards.greenhouse.io/arco/jobs/4380071009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:33Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:24Z"
   },
   {
    "title": "Construction Project Manager Intern or Co-Op (Summer 2027)",
@@ -3353,13 +3330,13 @@
    "url": "https://job-boards.greenhouse.io/arcodb/jobs/4379425009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:33Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:24Z"
   },
   {
    "title": "Entry Level Business Operations Analyst",
    "company": "Further",
-   "location": "Cleveland, OH",
+   "location": "Atlanta, GA",
    "workStyle": "Hybrid",
    "type": "Full-time",
    "level": "Entry",
@@ -3377,8 +3354,8 @@
    "url": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8384027002",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:33Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:17:00Z"
   },
   {
    "title": "Summer 2027: Marketing Intern",
@@ -3401,32 +3378,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/c99b2457-451b-4a7b-a874-e50b955288f5",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:53Z"
-  },
-  {
-   "title": "Summer 2027: Data Analytics Intern",
-   "company": "Amplify",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Data / Analytics",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "sql",
-    "python",
-    "tableau",
-    "data analysis",
-    "excel"
-   ],
-   "summary": "Paid remote 10-week internship cleaning education product data, finding usage trends and building dashboards and reports.",
-   "url": "https://jobs.ashbyhq.com/amplify/7b859cc1-1354-43c5-bbd4-0571e85f7c51",
-   "source": "Ashby",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:25Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:13Z"
   },
   {
    "title": "People & Culture AI Transformation Intern - Summer 2027",
@@ -3449,8 +3402,8 @@
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971202101",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:11:48Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:43Z"
   },
   {
    "title": "Data Analytics & Programs Intern - Summer 2027",
@@ -3473,8 +3426,8 @@
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955300101",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:05Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:17:00Z"
   },
   {
    "title": "Project Coordinator",
@@ -3497,8 +3450,8 @@
    "url": "https://job-boards.greenhouse.io/qgenda/jobs/4755078008",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:40Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:17:00Z"
   },
   {
    "title": "Health Center Associate - Cobb",
@@ -3521,8 +3474,8 @@
    "url": "https://jobs.lever.co/ppse/0efc001f-73e9-4436-a141-97dccdfd875e",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:40Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:43Z"
   },
   {
    "title": "Bilingual Health Center Associate I",
@@ -3545,8 +3498,8 @@
    "url": "https://jobs.lever.co/ppse/45833ee1-b6bc-4517-b342-3bdf36dea366",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:40Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:43Z"
   },
   {
    "title": "Summer 2027: People Team Intern",
@@ -3569,8 +3522,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/9fc6f234-5ed1-4ada-999a-a3d177370980",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:25Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:13Z"
   },
   {
    "title": "Summer 2027: Sales Intern",
@@ -3593,8 +3546,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/d7018048-760b-492c-a6ab-d51673331ae2",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:41Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:31Z"
   },
   {
    "title": "Account Coordinator",
@@ -3617,8 +3570,8 @@
    "url": "https://jobs.lever.co/ideasunited/34ef2606-05a5-4c43-89ff-cc282eecee64",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:40Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:43Z"
   },
   {
    "title": "Business Operations Associate",
@@ -3641,8 +3594,8 @@
    "url": "https://jobs.lever.co/nphub/2e046a04-e6d8-419b-a24d-97be01ce7337",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:40Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:43Z"
   },
   {
    "title": "Policy & Public Affairs Associate",
@@ -3665,8 +3618,8 @@
    "url": "https://job-boards.greenhouse.io/democracyforward/jobs/5172924008",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:40Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:17:00Z"
   },
   {
    "title": "Project Management Intern (Summer 2027)",
@@ -3689,8 +3642,8 @@
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4987731101",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:12:20Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:17:00Z"
   },
   {
    "title": "Professional Services Intern (Summer 2027)",
@@ -3713,8 +3666,8 @@
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4987734101",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:40Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:17:00Z"
   },
   {
    "title": "Summer 2027: Supply Chain Intern",
@@ -3737,8 +3690,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/143c8ccc-69ce-4141-bcfe-0bc553ea49b4",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:13:58Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:31Z"
   },
   {
    "title": "Summer 2027: Corporate Strategy Intern",
@@ -3761,8 +3714,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/9d58173f-3112-4c03-b393-3c2dab4c1e20",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:13Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:31Z"
   },
   {
    "title": "Summer 2027: Customer Experience Intern",
@@ -3785,8 +3738,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/cb658439-f141-451e-9949-8651dc8c549d",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:14:29Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:14:31Z"
   },
   {
    "title": "Product Management Summer Internship",
@@ -3809,8 +3762,8 @@
    "url": "https://jobs.lever.co/popmenu/1b7606be-975b-48ad-b6ec-c44008c037d7",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:15:40Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:16:43Z"
   },
   {
    "title": "Business Development Representative",
@@ -3833,8 +3786,56 @@
    "url": "https://job-boards.greenhouse.io/onetrust/jobs/8315193",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-02",
-   "checkedAt": "2026-12-02T11:16:46Z"
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:18:02Z"
+  },
+  {
+   "title": "Summer 2027: IT Services Intern",
+   "company": "Amplify",
+   "location": "Remote (US)",
+   "workStyle": "Remote",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "IT",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "help desk",
+    "troubleshooting",
+    "servicenow",
+    "microsoft 365",
+    "documentation"
+   ],
+   "summary": "Paid remote 10-week internship handling help desk tickets, device provisioning, account setup and IT documentation for an edtech company.",
+   "url": "https://jobs.ashbyhq.com/amplify/ae648c1a-0973-440e-902d-cc41dc60f52f",
+   "source": "Ashby",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:17:45Z"
+  },
+  {
+   "title": "Summer 2027: Finance Intern",
+   "company": "Amplify",
+   "location": "Remote (US)",
+   "workStyle": "Remote",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Finance",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "excel",
+    "financial modeling",
+    "budgeting",
+    "forecasting",
+    "sql"
+   ],
+   "summary": "Paid remote 10-week internship supporting budgeting, forecasting, variance analysis and financial models at a K-12 education company.",
+   "url": "https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853",
+   "source": "Ashby",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T11:17:45Z"
   }
  ]
 }
