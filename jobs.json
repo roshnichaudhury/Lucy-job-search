@@ -1,12 +1,12 @@
 {
- "updated": "December 5, 2026",
- "updatedAt": "2026-12-05T11:15:04Z",
+ "updated": "December 6, 2026",
+ "updatedAt": "2026-12-06T11:16:40Z",
  "sources": [
   "Greenhouse",
   "Lever",
   "Ashby"
  ],
- "count": 160,
+ "count": 158,
  "jobs": [
   {
    "title": "Marketing Associate (2026 Graduates)",
@@ -149,8 +149,8 @@
    "url": "https://job-boards.greenhouse.io/tegnainc/jobs/5140770007?gh_jid=5140770007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:10:48Z"
+   "checked": "2026-12-06",
+   "checkedAt": "2026-12-06T11:11:30Z"
   },
   {
    "title": "2027 Summer Marketing Internships",
@@ -194,30 +194,6 @@
    ],
    "summary": "Ten-week summer program where undergraduates work on team projects at the auction house and present a capstone to executives.",
    "url": "https://job-boards.greenhouse.io/sothebys/jobs/6212456004",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:10:48Z"
-  },
-  {
-   "title": "Talent Acquisition Coordinator",
-   "company": "Galaxy",
-   "location": "New York, NY",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "HR/Recruiting",
-   "salaryMin": 90000,
-   "salaryMax": 110000,
-   "skills": [
-    "microsoft excel",
-    "outlook",
-    "applicant tracking system",
-    "interview coordination",
-    "calendar management"
-   ],
-   "summary": "Schedules interviews, manages job postings and applicant tracking, and supports the Chief People Officer's calendar and recruiting work.",
-   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/5978783004",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
    "checked": "2026-12-05",
@@ -1634,8 +1610,8 @@
    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:12:22Z"
+   "checked": "2026-12-06",
+   "checkedAt": "2026-12-06T11:13:48Z"
   },
   {
    "title": "Data Analyst / Associate Data Scientist",
@@ -2445,30 +2421,6 @@
    "checkedAt": "2026-12-05T11:13:25Z"
   },
   {
-   "title": "Customer Service Specialist, Tier 2",
-   "company": "Greenlight",
-   "location": "Atlanta, GA (also Phoenix, Mesa, Tampa, Orlando, Jacksonville)",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Customer Service",
-   "salaryMin": 47840,
-   "salaryMax": 47840,
-   "skills": [
-    "customer service",
-    "troubleshooting",
-    "crm",
-    "active listening",
-    "written communication"
-   ],
-   "summary": "Handles escalated phone and email support for a family banking and debit card app; requires a high school diploma.",
-   "url": "https://jobs.lever.co/greenlight/e77f45da-2d57-4647-ba1f-0b3f1a28d421",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:25Z"
-  },
-  {
    "title": "Junior Office Manager",
    "company": "Hive Financial Systems",
    "location": "Atlanta, GA",
@@ -2609,8 +2561,8 @@
    "url": "https://job-boards.greenhouse.io/axios/jobs/8157808",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:25Z"
+   "checked": "2026-12-06",
+   "checkedAt": "2026-12-06T11:14:37Z"
   },
   {
    "title": "Patient Care Coordinator",
@@ -3139,8 +3091,8 @@
    "url": "https://jobs.lever.co/Aprio/4ee92227-eb0c-4cca-a353-434776218f8f",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:13Z"
+   "checked": "2026-12-06",
+   "checkedAt": "2026-12-06T11:15:17Z"
   },
   {
    "title": "Training and Experience Coordinator",
@@ -3186,8 +3138,8 @@
    "url": "https://job-boards.greenhouse.io/jencapinc/jobs/5198365007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:18Z"
+   "checked": "2026-12-06",
+   "checkedAt": "2026-12-06T11:15:46Z"
   },
   {
    "title": "2027 Summer News Intern | Multiple Locations",
@@ -3234,8 +3186,8 @@
    "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5283228007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:33Z"
+   "checked": "2026-12-06",
+   "checkedAt": "2026-12-06T11:15:54Z"
   },
   {
    "title": "Entry Level 3D Drafter (#3059)",
@@ -3786,8 +3738,8 @@
    "url": "https://job-boards.greenhouse.io/onetrust/jobs/8315193",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:58Z"
+   "checked": "2026-12-06",
+   "checkedAt": "2026-12-06T11:15:38Z"
   },
   {
    "title": "Summer 2027: IT Services Intern",
