@@ -1,37 +1,13 @@
 {
- "updated": "December 6, 2026",
- "updatedAt": "2026-12-06T11:16:40Z",
+ "updated": "December 7, 2026",
+ "updatedAt": "2026-12-07T11:14:42Z",
  "sources": [
   "Greenhouse",
   "Lever",
   "Ashby"
  ],
- "count": 158,
+ "count": 157,
  "jobs": [
-  {
-   "title": "Marketing Associate (2026 Graduates)",
-   "company": "Appian",
-   "location": "McLean, VA",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Marketing",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "google workspace",
-    "written communication",
-    "event coordination",
-    "campaign tracking",
-    "crm"
-   ],
-   "summary": "Supports marketing programs at a process automation software company, helping with events, campaign tracking, data management and content.",
-   "url": "https://job-boards.greenhouse.io/appian/jobs/7560321",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:10:48Z"
-  },
   {
    "title": "Sales Development Representative",
    "company": "Greenlight Guru",
@@ -149,8 +125,8 @@
    "url": "https://job-boards.greenhouse.io/tegnainc/jobs/5140770007?gh_jid=5140770007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-06",
-   "checkedAt": "2026-12-06T11:11:30Z"
+   "checked": "2026-12-07",
+   "checkedAt": "2026-12-07T11:11:48Z"
   },
   {
    "title": "2027 Summer Marketing Internships",
@@ -292,8 +268,8 @@
    "url": "https://job-boards.greenhouse.io/flexport/jobs/7450530",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:03Z"
+   "checked": "2026-12-07",
+   "checkedAt": "2026-12-07T11:11:25Z"
   },
   {
    "title": "Customs Associate",
