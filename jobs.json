@@ -1,109 +1,13 @@
 {
- "updated": "December 7, 2026",
- "updatedAt": "2026-12-07T11:14:42Z",
+ "updated": "December 8, 2026",
+ "updatedAt": "2026-12-08T11:21:14Z",
  "sources": [
   "Greenhouse",
   "Lever",
   "Ashby"
  ],
- "count": 157,
+ "count": 119,
  "jobs": [
-  {
-   "title": "Sales Development Representative",
-   "company": "Greenlight Guru",
-   "location": "Atlanta, GA (also Boston, Chicago, Indianapolis)",
-   "workStyle": "Unknown",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Sales",
-   "salaryMin": 45000,
-   "salaryMax": 50000,
-   "skills": [
-    "cold calling",
-    "outbound email",
-    "prospecting",
-    "crm",
-    "account research"
-   ],
-   "summary": "Qualifies inbound leads and prospects outbound accounts to book sales opportunities for a medical device quality software company.",
-   "url": "https://job-boards.greenhouse.io/greenlightguru/jobs/4676806007",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:10:48Z"
-  },
-  {
-   "title": "Marketing Coordinator, Events",
-   "company": "OpenSesame",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Marketing",
-   "salaryMin": 70000,
-   "salaryMax": 80000,
-   "skills": [
-    "event logistics",
-    "vendor management",
-    "budget management",
-    "hubspot",
-    "asana"
-   ],
-   "summary": "Plans and runs the company's trade show and live event calendar, managing vendors and budgets and tracking event results.",
-   "url": "https://job-boards.greenhouse.io/opensesame/jobs/8099058?gh_jid=8099058",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:10:48Z"
-  },
-  {
-   "title": "Marketing Operations Coordinator",
-   "company": "Ylopo",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Marketing",
-   "salaryMin": 50000,
-   "salaryMax": 55000,
-   "skills": [
-    "local service ads",
-    "google business profile",
-    "data analysis",
-    "seo/sem",
-    "client communication"
-   ],
-   "summary": "Optimizes Google Local Service Ads and Business Profile listings for real estate clients and reports campaign performance.",
-   "url": "https://job-boards.greenhouse.io/ylopo/jobs/6179907004",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:10:48Z"
-  },
-  {
-   "title": "Marketing Associate",
-   "company": "Hive",
-   "location": "San Francisco, CA",
-   "workStyle": "Unknown",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Marketing",
-   "salaryMin": 50000,
-   "salaryMax": 70000,
-   "skills": [
-    "market research",
-    "data reporting",
-    "presentation design",
-    "written communication",
-    "project management"
-   ],
-   "summary": "Supports AI company marketing campaigns by gathering feedback, analyzing results and building reports and marketing materials.",
-   "url": "https://jobs.lever.co/hive/afc477f8-d993-4eb2-887e-c64d8e6546c3",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:10:48Z"
-  },
   {
    "title": "Financial Analyst",
    "company": "TEGNA Inc.",
@@ -125,8 +29,8 @@
    "url": "https://job-boards.greenhouse.io/tegnainc/jobs/5140770007?gh_jid=5140770007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-07",
-   "checkedAt": "2026-12-07T11:11:48Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:12:30Z"
   },
   {
    "title": "2027 Summer Marketing Internships",
@@ -198,30 +102,6 @@
    "sponsorship": "Offered",
    "checked": "2026-12-05",
    "checkedAt": "2026-12-05T11:10:48Z"
-  },
-  {
-   "title": "Sales Development Representative (API / CPaaS)",
-   "company": "Vonage",
-   "location": "Atlanta, GA",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Sales",
-   "salaryMin": 46000,
-   "salaryMax": 61000,
-   "skills": [
-    "salesforce",
-    "linkedin sales navigator",
-    "crm",
-    "outbound prospecting",
-    "cold calling"
-   ],
-   "summary": "Prospects and qualifies businesses for Vonage's communications API products and books meetings for the sales team.",
-   "url": "https://job-boards.greenhouse.io/vonage/jobs/8746217002",
-   "source": "Greenhouse",
-   "sponsorship": "Not offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:03Z"
   },
   {
    "title": "Impiricus Intern",
@@ -319,30 +199,6 @@
    "checkedAt": "2026-12-05T11:11:03Z"
   },
   {
-   "title": "Entry Level Business Development Representative",
-   "company": "Bisnow",
-   "location": "Chicago, IL",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Sales",
-   "salaryMin": 50000,
-   "salaryMax": 55000,
-   "skills": [
-    "salesforce",
-    "prospecting",
-    "phone outreach",
-    "email outreach",
-    "pipeline building"
-   ],
-   "summary": "Builds relationships with marketing decision makers and sells event sponsorships for a commercial real estate media company.",
-   "url": "https://jobs.lever.co/bisnow/222a67d9-75c0-4617-bfdf-aeee97809ba6",
-   "source": "Lever",
-   "sponsorship": "Not offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:03Z"
-  },
-  {
    "title": "Marketing Coordinator - Email Marketing",
    "company": "Bisnow",
    "location": "New York, NY",
@@ -410,8 +266,8 @@
    "url": "https://jobs.lever.co/bamko/034d843a-cd17-4ecc-84f9-be6a2cc6228b",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:03Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:13:43Z"
   },
   {
    "title": "KIP Spring 2027 - Programs Outreach Intern - Foundation for Economic Education",
@@ -509,29 +365,6 @@
    "checkedAt": "2026-12-05T11:11:19Z"
   },
   {
-   "title": "Summer Analyst 2027",
-   "company": "Bessemer Venture Partners",
-   "location": "New York, NY",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Finance / Venture Capital",
-   "salaryMin": 114400,
-   "salaryMax": 114400,
-   "skills": [
-    "accounting basics",
-    "investing basics",
-    "due diligence",
-    "communication"
-   ],
-   "summary": "Ten-week summer analyst sources startups, talks with founders, supports due diligence and joins venture partnership meetings.",
-   "url": "https://job-boards.greenhouse.io/bvpanalyst/jobs/4633431005",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:19Z"
-  },
-  {
    "title": "Spring 2027 Global Planning & Logistics Co-op (Jan - July 2027)",
    "company": "Hasbro",
    "location": "Boston, MA",
@@ -604,30 +437,6 @@
    "checkedAt": "2026-12-05T11:11:19Z"
   },
   {
-   "title": "Patient Care Coordinator",
-   "company": "Specialty1 Partners",
-   "location": "Sacramento, CA",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Healthcare",
-   "salaryMin": 41600,
-   "salaryMax": 49920,
-   "skills": [
-    "front desk",
-    "patient records",
-    "phone handling",
-    "osha standards",
-    "infection control"
-   ],
-   "summary": "Runs front-office administration at an oral surgery practice, handling patient records, calls and check-in so patients feel welcome.",
-   "url": "https://job-boards.greenhouse.io/specialty1/jobs/4693318006",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:19Z"
-  },
-  {
    "title": "Clinical Research Coordinator I/II/III Opportunities",
    "company": "Headlands Research",
    "location": "Atlanta, GA",
@@ -672,33 +481,8 @@
    "url": "https://job-boards.greenhouse.io/ennoblecare/jobs/4718368006",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:19Z"
-  },
-  {
-   "title": "Medical Assistant",
-   "company": "Georgia Dermatology Partners",
-   "location": "Braselton, GA",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Healthcare",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "emr",
-    "microsoft office",
-    "sterile technique",
-    "infection control",
-    "scribing",
-    "prior authorizations"
-   ],
-   "summary": "Supports dermatology physicians by rooming patients, documenting histories and assisting with biopsies, excisions and other procedures.",
-   "url": "https://job-boards.greenhouse.io/georgiadermatology/jobs/5203245007",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:35Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:14:44Z"
   },
   {
    "title": "Research Assistant",
@@ -821,54 +605,6 @@
    "checkedAt": "2026-12-05T11:11:35Z"
   },
   {
-   "title": "Editorial Assistant, The Cut",
-   "company": "Vox Media",
-   "location": "New York, NY",
-   "workStyle": "Unknown",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Media/Editorial",
-   "salaryMin": 65000,
-   "salaryMax": 80000,
-   "skills": [
-    "news writing",
-    "editorial calendar management",
-    "research",
-    "social media monitoring",
-    "event planning"
-   ],
-   "summary": "Writes daily news posts for The Cut and handles editorial administration, scheduling and calendar management for the team.",
-   "url": "https://job-boards.greenhouse.io/voxmedia/jobs/8142730",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:35Z"
-  },
-  {
-   "title": "Research Assistant/Research Analyst, Regulatory Affairs and Legal Research",
-   "company": "Democracy Forward",
-   "location": "Washington, DC",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Public Policy",
-   "salaryMin": 72100,
-   "salaryMax": 72100,
-   "skills": [
-    "westlaw",
-    "heinonline",
-    "pacer",
-    "airtable",
-    "legal research"
-   ],
-   "summary": "Tracks federal rulemaking, researches issues for public comments and maintains data systems for a legal nonprofit's regulatory team.",
-   "url": "https://job-boards.greenhouse.io/democracyforward/jobs/5418228008",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:35Z"
-  },
-  {
    "title": "Collegiate Associates Program",
    "company": "Manhattan Institute for Policy Research",
    "location": "New York, NY",
@@ -914,30 +650,6 @@
    "sponsorship": "Not stated",
    "checked": "2026-12-05",
    "checkedAt": "2026-12-05T11:11:35Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Economic Research Intern - Fulcrum Foundation",
-   "company": "Stand Together (Fulcrum Foundation)",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Public Policy",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "excel",
-    "google sheets",
-    "r",
-    "stata",
-    "writing"
-   ],
-   "summary": "Gathers data, reviews proposed rules and helps draft comment letters and briefs on state regulatory policy for senior researchers.",
-   "url": "https://jobs.lever.co/standtogether/f5e17e1b-76fa-4a0f-a719-149c6b8c6c5f",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:51Z"
   },
   {
    "title": "KIP Spring 2027 - Policy Team Intern - Ballotpedia",
@@ -1107,30 +819,6 @@
    "checkedAt": "2026-12-05T11:11:51Z"
   },
   {
-   "title": "Partner Education Specialist",
-   "company": "Ellevation Education",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Education/Edtech",
-   "salaryMin": 70000,
-   "salaryMax": 80000,
-   "skills": [
-    "lms",
-    "webinar tools",
-    "instructional design",
-    "adult learning",
-    "facilitation"
-   ],
-   "summary": "Delivers training sessions for school partners using an English-learner edtech platform; requires a K-12 teaching or coaching background.",
-   "url": "https://jobs.lever.co/ellevationeducation/0c227973-c20c-4821-988c-1403d5e93f5a",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:11:51Z"
-  },
-  {
    "title": "Events Coordinator (Internal Events)",
    "company": "Engine",
    "location": "Remote (US)",
@@ -1199,30 +887,6 @@
    "url": "https://job-boards.greenhouse.io/brooklinen/jobs/7630171",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:12:05Z"
-  },
-  {
-   "title": "Logistics & Inventory Associate",
-   "company": "Teleo",
-   "location": "Palo Alto, CA",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Logistics/Supply Chain",
-   "salaryMin": 58240,
-   "salaryMax": 83200,
-   "skills": [
-    "erp systems",
-    "google workspace",
-    "jira",
-    "fedex and ups shipping",
-    "barcoding"
-   ],
-   "summary": "Handles receiving and shipping, keeps inventory counts accurate, prepares product kits and organizes the warehouse; entry-level candidates welcome.",
-   "url": "https://jobs.lever.co/teleo/f27173b7-9f43-4a70-877d-5cec4872a98e",
-   "source": "Lever",
-   "sponsorship": "Not stated",
    "checked": "2026-12-05",
    "checkedAt": "2026-12-05T11:12:05Z"
   },
@@ -1417,30 +1081,6 @@
    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4595665005",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:12:22Z"
-  },
-  {
-   "title": "Software Engineer Intern — Summer 2027",
-   "company": "Gallup",
-   "location": "San Francisco, CA",
-   "workStyle": "Hybrid",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Software Engineering",
-   "salaryMin": 93600,
-   "salaryMax": 104000,
-   "skills": [
-    "typescript",
-    "javascript",
-    "react",
-    "python",
-    "sql"
-   ],
-   "summary": "Intern improving customer-facing front-end and back-end applications and prototyping AI-driven experiences.",
-   "url": "https://job-boards.greenhouse.io/gallup/jobs/4395897009",
-   "source": "Greenhouse",
-   "sponsorship": "Not offered",
    "checked": "2026-12-05",
    "checkedAt": "2026-12-05T11:12:22Z"
   },
@@ -1685,53 +1325,6 @@
    "checkedAt": "2026-12-05T11:12:39Z"
   },
   {
-   "title": "Associate Security Engineer",
-   "company": "AHEAD",
-   "location": "Atlanta, GA / Chicago, IL",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Cybersecurity",
-   "salaryMin": 80000,
-   "salaryMax": 88000,
-   "skills": [
-    "cybersecurity",
-    "iam",
-    "zero trust",
-    "security+",
-    "aws"
-   ],
-   "summary": "Completes a three-month security training program, then delivers security solutions on client consulting projects.",
-   "url": "https://jobs.lever.co/thinkahead/aba3178d-817b-424e-beb3-9639d5a1970a",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:12:39Z"
-  },
-  {
-   "title": "IS and Cyber Security Professional – Entry (AFIN Reporting Cell - NDCI - ESI)",
-   "company": "Computer World Services",
-   "location": "Lackland AFB, TX",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Cybersecurity",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "security+",
-    "incident reporting",
-    "pii incidents",
-    "cysa+"
-   ],
-   "summary": "Tracks, analyzes, and resolves cybersecurity and data storage incidents for Air Force networks; requires TS/SCI clearance.",
-   "url": "https://jobs.lever.co/cwsc/27846583-e5c8-41f9-b84c-dcefe578e685",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:12:39Z"
-  },
-  {
    "title": "Network Operations Center Technician I - Monitoring Cell (Sensor)",
    "company": "Computer World Services",
    "location": "Lackland AFB, TX",
@@ -1823,8 +1416,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/0b593144-07c5-45be-b979-6c37879e6300/application",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:12:39Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:12:19Z"
   },
   {
    "title": "Product Design Intern (2027)",
@@ -1871,30 +1464,6 @@
    "sponsorship": "Not offered",
    "checked": "2026-12-05",
    "checkedAt": "2026-12-05T11:12:39Z"
-  },
-  {
-   "title": "Jr. Online Graphic Designer",
-   "company": "WebFX",
-   "location": "Ann Arbor, MI",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Design",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "adobe creative suite",
-    "figma",
-    "typography",
-    "responsive design",
-    "html/css"
-   ],
-   "summary": "Creates web graphics, ads, and digital marketing assets within an existing design system.",
-   "url": "https://jobs.lever.co/webfx/93f0546c-11a3-4366-b6fd-510b40a586e2",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:12:56Z"
   },
   {
    "title": "Bilingual Patient Access Associate (English and Spanish)",
@@ -1969,30 +1538,6 @@
    "checkedAt": "2026-12-05T11:12:56Z"
   },
   {
-   "title": "Full Desk Accounting and Finance Recruiter",
-   "company": "Vaco",
-   "location": "Atlanta, GA",
-   "workStyle": "Unknown",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Human Resources",
-   "salaryMin": 60000,
-   "salaryMax": 80000,
-   "skills": [
-    "recruiting",
-    "sales prospecting",
-    "client relationships",
-    "interviewing",
-    "bullhorn"
-   ],
-   "summary": "Blended recruiting and sales role: win job orders from clients and recruit candidates to fill them; open to 0-18 months experience.",
-   "url": "https://job-boards.greenhouse.io/vaco/jobs/7539234003",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:12:56Z"
-  },
-  {
    "title": "Assistant Teacher (Assistant Guide)",
    "company": "Guidepost Montessori",
    "location": "Milton, GA (Atlanta metro)",
@@ -2011,30 +1556,6 @@
    ],
    "summary": "Support lead guides in a Montessori classroom for ages 3-6 at the Deerfield school; Montessori experience welcome but not required.",
    "url": "https://job-boards.greenhouse.io/guidepostmontessori/jobs/8315073",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:12:56Z"
-  },
-  {
-   "title": "Talent Acquisition Coordinator",
-   "company": "MD Capital Premier Billing",
-   "location": "Queens, NY",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Human Resources",
-   "salaryMin": 45000,
-   "salaryMax": 55000,
-   "skills": [
-    "interview scheduling",
-    "resume screening",
-    "applicant tracking systems",
-    "microsoft office",
-    "communication"
-   ],
-   "summary": "Screen resumes, run initial phone screens, schedule interviews and keep ATS records for a healthcare billing company; 1-3 years preferred.",
-   "url": "https://job-boards.greenhouse.io/mdcapitalpremierbilling/jobs/4234031009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
    "checked": "2026-12-05",
@@ -2061,8 +1582,8 @@
    "url": "https://job-boards.greenhouse.io/forbes/jobs/5197136004",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:12:56Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:17:42Z"
   },
   {
    "title": "Service Agent, Patient Care Coordinator",
@@ -2231,53 +1752,6 @@
    "checkedAt": "2026-12-05T11:13:10Z"
   },
   {
-   "title": "Business Development Rep II",
-   "company": "OneTrust",
-   "location": "Atlanta, GA",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Sales",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "salesforce",
-    "cold calling",
-    "lead qualification",
-    "communication"
-   ],
-   "summary": "Qualify inbound leads and hand off opportunities to account executives at a privacy software company; 1-3 years sales experience.",
-   "url": "https://job-boards.greenhouse.io/onetrust/jobs/8074385",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:10Z"
-  },
-  {
-   "title": "Junior Design Intern",
-   "company": "Pursuit",
-   "location": "Long Island City, NY",
-   "workStyle": "Unknown",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Design",
-   "salaryMin": 52000,
-   "salaryMax": 72800,
-   "skills": [
-    "figma",
-    "photoshop",
-    "adobe creative suite",
-    "photography",
-    "video editing"
-   ],
-   "summary": "25-hour-per-week creative intern producing social, brand, web and event assets; 1-2 years creative experience and portfolio expected.",
-   "url": "https://job-boards.greenhouse.io/pursuit/jobs/7991738",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:10Z"
-  },
-  {
    "title": "Designer",
    "company": "Dorsia",
    "location": "New York, NY or Miami, FL",
@@ -2325,30 +1799,6 @@
    "checkedAt": "2026-12-05T11:13:10Z"
   },
   {
-   "title": "IT Support Associate",
-   "company": "Ohalo",
-   "location": "Watsonville, CA",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "IT",
-   "salaryMin": 54000,
-   "salaryMax": 67000,
-   "skills": [
-    "macos",
-    "windows",
-    "google workspace",
-    "mdm",
-    "networking"
-   ],
-   "summary": "Frontline IT support handling hardware, software, access issues and onboarding at a plant genetics company; internships count toward experience.",
-   "url": "https://job-boards.greenhouse.io/ohalogenetics/jobs/4744361005",
-   "source": "Greenhouse",
-   "sponsorship": "Not offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:10Z"
-  },
-  {
    "title": "Sales Development Representative (SDR)",
    "company": "FinQuery",
    "location": "Atlanta, GA",
@@ -2369,54 +1819,6 @@
    "url": "https://jobs.lever.co/finquery/763b1be4-025b-4289-a8d4-ec0727fa7a78",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:25Z"
-  },
-  {
-   "title": "Account Specialist",
-   "company": "CallRail",
-   "location": "Atlanta, GA",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Sales",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "product demos",
-    "solution selling",
-    "salesforce",
-    "pipeline management",
-    "communication"
-   ],
-   "summary": "Runs demos and turns free trials into customers for a call-tracking marketing software company; asks for about two years of software sales.",
-   "url": "https://job-boards.greenhouse.io/callrail/jobs/8249103",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:25Z"
-  },
-  {
-   "title": "Junior Office Manager",
-   "company": "Hive Financial Systems",
-   "location": "Atlanta, GA",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Business Operations",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "office administration",
-    "event planning",
-    "vendor management",
-    "microsoft office",
-    "organization"
-   ],
-   "summary": "Runs the front desk, office supplies, vendors, events and new-hire logistics at an Atlanta financial services firm; bachelor's degree required.",
-   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5251766007",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
    "checked": "2026-12-05",
    "checkedAt": "2026-12-05T11:13:25Z"
   },
@@ -2469,30 +1871,6 @@
    "checkedAt": "2026-12-05T11:13:25Z"
   },
   {
-   "title": "People Operations Coordinator",
-   "company": "Green Thumb Industries",
-   "location": "Chicago, IL",
-   "workStyle": "Unknown",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "HR",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "interview scheduling",
-    "onboarding",
-    "background checks",
-    "hris",
-    "ms office"
-   ],
-   "summary": "Schedules interviews, prepares offer letters and runs new-hire paperwork for a consumer packaged goods company; asks for two years of HR or admin work.",
-   "url": "https://job-boards.greenhouse.io/greenthumbindustries/jobs/7232991",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:25Z"
-  },
-  {
    "title": "Customer Operations & Logistics Coordinator, Tampa",
    "company": "Verkada",
    "location": "Tampa, FL",
@@ -2513,8 +1891,8 @@
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5191759007",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:25Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:17:34Z"
   },
   {
    "title": "Business Development Associate",
@@ -2561,8 +1939,8 @@
    "url": "https://job-boards.greenhouse.io/specialty1/jobs/4703078006",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:25Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:17:25Z"
   },
   {
    "title": "KIP Spring 2027 - Marketing and Communications Intern - Atlas Network",
@@ -2682,8 +2060,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/855d22a3-f15e-49f6-854c-29e505653efa/application?embed=true",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:41Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:12:19Z"
   },
   {
    "title": "Ground Software Engineering Intern (Summer 2027)",
@@ -2758,54 +2136,6 @@
    "checkedAt": "2026-12-05T11:13:41Z"
   },
   {
-   "title": "SOC Support Specialist - West Coast Weekend Shift",
-   "company": "Huntress",
-   "location": "Remote (US, Pacific Time Zone)",
-   "workStyle": "Remote",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Cybersecurity",
-   "salaryMin": 50000,
-   "salaryMax": 65000,
-   "skills": [
-    "customer support",
-    "cybersecurity basics",
-    "troubleshooting",
-    "microsoft 365",
-    "siem"
-   ],
-   "summary": "Entry-level remote role translating security operations center actions for partners via phone, chat and email; Sunday-Thursday Pacific schedule.",
-   "url": "https://job-boards.greenhouse.io/huntress/jobs/7329255003",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:41Z"
-  },
-  {
-   "title": "Research Associate, Antibody Development",
-   "company": "Ginkgo Bioworks",
-   "location": "Massachusetts, US",
-   "workStyle": "Unknown",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Science / Lab",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "biophysical assays",
-    "protein characterization",
-    "electronic lab notebooks",
-    "assay validation",
-    "biochemistry"
-   ],
-   "summary": "Bench role running biophysical and in vitro assays to assess stability and developability of therapeutic antibody candidates; BS-level entry.",
-   "url": "https://job-boards.greenhouse.io/ginkgobioworks/jobs/4744558007",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:41Z"
-  },
-  {
    "title": "2027 Supply Chain Intern",
    "company": "Anduril Industries",
    "location": "Costa Mesa, CA; Santa Ana, CA; Fort Collins, CO; Waltham, MA; Quincy, MA",
@@ -2831,55 +2161,7 @@
    "checkedAt": "2026-12-05T11:13:56Z"
   },
   {
-   "title": "Business Development Associate",
-   "company": "Geotab",
-   "location": "Atlanta, GA or Las Vegas, NV",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Sales",
-   "salaryMin": 110000,
-   "salaryMax": 160000,
-   "skills": [
-    "salesforce",
-    "salesloft",
-    "prospecting",
-    "product demos",
-    "communication"
-   ],
-   "summary": "Prospects and demos fleet telematics to small and mid-sized fleets; pay shown is on-target earnings including commission.",
-   "url": "https://job-boards.greenhouse.io/geotab/jobs/5436966008",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:56Z"
-  },
-  {
-   "title": "Software Engineer Intern - Summer 2027",
-   "company": "Belvedere Trading",
-   "location": "Chicago, IL",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Software Engineering",
-   "salaryMin": 130000,
-   "salaryMax": 130000,
-   "skills": [
-    "c++",
-    "c#",
-    "java",
-    "debugging",
-    "testing"
-   ],
-   "summary": "Works with engineers building low-latency trading systems from design to deployment, plus an in-house trading curriculum.",
-   "url": "https://jobs.lever.co/belvederetrading/10746b3d-1760-4573-9b63-b93f5a5e4fc0",
-   "source": "Lever",
-   "sponsorship": "Offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:56Z"
-  },
-  {
-   "title": "Health Center Associate I",
+   "title": "Health Center Associate - East Atlanta",
    "company": "Planned Parenthood Southeast",
    "location": "Atlanta, GA",
    "workStyle": "On-site",
@@ -2899,8 +2181,8 @@
    "url": "https://jobs.lever.co/ppse/55b90664-1e74-4eba-90f1-c4a35a2e40c6",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:56Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:14:59Z"
   },
   {
    "title": "2027 Claude Corps Fellow",
@@ -2999,54 +2281,6 @@
    "checkedAt": "2026-12-05T11:13:56Z"
   },
   {
-   "title": "Marketing Associate | Graduate Leadership Program",
-   "company": "Further",
-   "location": "Atlanta, GA",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Marketing",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "content",
-    "hubspot",
-    "salesforce",
-    "analytics",
-    "writing"
-   ],
-   "summary": "Grad program role supporting brand, lead generation and content across social, email and web, plus events and marketing metrics.",
-   "url": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8384029002",
-   "source": "Greenhouse",
-   "sponsorship": "Not offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:56Z"
-  },
-  {
-   "title": "Campus AI & Automation Associate - ATL",
-   "company": "Aprio",
-   "location": "Atlanta, GA",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Software",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "python",
-    "c#/.net",
-    "sql",
-    "azure",
-    "llms"
-   ],
-   "summary": "Campus-hire role building AI and automation solutions, APIs and proofs of concept on Azure for tax, audit and advisory teams.",
-   "url": "https://jobs.lever.co/Aprio/9d2bacac-b74e-46ba-8fd3-ad3abb8b1378",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:13:56Z"
-  },
-  {
    "title": "Aprio 2028 Internship Application - Tax/Audit - Atlanta, GA",
    "company": "Aprio",
    "location": "Atlanta, GA",
@@ -3091,8 +2325,8 @@
    "url": "https://jobs.lever.co/ppse/0219d988-f744-428c-9c23-9a294cafd7eb",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:13Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:14:59Z"
   },
   {
    "title": "2027 Summer Insurance Internship",
@@ -3166,30 +2400,6 @@
    "checkedAt": "2026-12-06T11:15:54Z"
   },
   {
-   "title": "Entry Level 3D Drafter (#3059)",
-   "company": "Wade Trim",
-   "location": "Buford, GA / Atlanta, GA",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Design",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "3d modeling",
-    "autodesk inventor",
-    "autocad",
-    "technical drawings",
-    "attention to detail"
-   ],
-   "summary": "Builds 3D models of electrical substations from drawings and LiDAR data, working with engineers to keep designs accurate and constructible.",
-   "url": "https://jobs.lever.co/wadetrim/d7551f38-de8d-4d55-89e9-bc54d17cd435",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:13Z"
-  },
-  {
    "title": "Donor Organizing - Program Associate",
    "company": "North Star Fund",
    "location": "New York, NY",
@@ -3234,8 +2444,8 @@
    "url": "https://job-boards.greenhouse.io/arco/jobs/4380071009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:13Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:19:07Z"
   },
   {
    "title": "Construction Project Manager Intern or Co-Op (Summer 2027)",
@@ -3258,32 +2468,8 @@
    "url": "https://job-boards.greenhouse.io/arcodb/jobs/4379425009",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:13Z"
-  },
-  {
-   "title": "Entry Level Business Operations Analyst",
-   "company": "Further",
-   "location": "Atlanta, GA",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Business Operations",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "sql",
-    "excel",
-    "salesforce",
-    "looker studio",
-    "documentation"
-   ],
-   "summary": "Graduate-program analyst tracking project milestones, keeping process documentation current and checking resource tools and timecard compliance.",
-   "url": "https://job-boards.greenhouse.io/furtherearlycareer/jobs/8384027002",
-   "source": "Greenhouse",
-   "sponsorship": "Not offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:13Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:18:12Z"
   },
   {
    "title": "Summer 2027: Marketing Intern",
@@ -3306,8 +2492,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/c99b2457-451b-4a7b-a874-e50b955288f5",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:37Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:12:19Z"
   },
   {
    "title": "People & Culture AI Transformation Intern - Summer 2027",
@@ -3358,30 +2544,6 @@
    "checkedAt": "2026-12-05T11:14:37Z"
   },
   {
-   "title": "Project Coordinator",
-   "company": "QGenda",
-   "location": "Atlanta, GA",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Business Operations",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "project management",
-    "customer onboarding",
-    "salesforce",
-    "client communication",
-    "microsoft office"
-   ],
-   "summary": "Guides healthcare-software customers through implementation, building project plans, running kickoff calls and tracking timelines, risks and status reports.",
-   "url": "https://job-boards.greenhouse.io/qgenda/jobs/4755078008",
-   "source": "Greenhouse",
-   "sponsorship": "Not offered",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:37Z"
-  },
-  {
    "title": "Health Center Associate - Cobb",
    "company": "Planned Parenthood Southeast",
    "location": "Marietta, GA (Atlanta metro)",
@@ -3402,32 +2564,8 @@
    "url": "https://jobs.lever.co/ppse/0efc001f-73e9-4436-a141-97dccdfd875e",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:37Z"
-  },
-  {
-   "title": "Bilingual Health Center Associate I",
-   "company": "Planned Parenthood Southeast",
-   "location": "Lawrenceville, GA (Atlanta metro)",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Healthcare",
-   "salaryMin": 43680,
-   "salaryMax": 47840,
-   "skills": [
-    "spanish fluency",
-    "electronic health records",
-    "patient education",
-    "lab testing",
-    "vital signs"
-   ],
-   "summary": "English-Spanish clinical support role in Gwinnett handling intake, lab work, patient education and checkout; asks for 2 years healthcare experience.",
-   "url": "https://jobs.lever.co/ppse/45833ee1-b6bc-4517-b342-3bdf36dea366",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:37Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:15:23Z"
   },
   {
    "title": "Summer 2027: People Team Intern",
@@ -3450,56 +2588,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/9fc6f234-5ed1-4ada-999a-a3d177370980",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:37Z"
-  },
-  {
-   "title": "Summer 2027: Sales Intern",
-   "company": "Amplify",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Sales",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "salesforce",
-    "hubspot",
-    "prospecting",
-    "presentations",
-    "crm"
-   ],
-   "summary": "Paid 10-week remote internship helping the sales team prospect school districts and prepare presentations and proposals for education accounts.",
-   "url": "https://jobs.ashbyhq.com/amplify/d7018048-760b-492c-a6ab-d51673331ae2",
-   "source": "Ashby",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:37Z"
-  },
-  {
-   "title": "Account Coordinator",
-   "company": "Ideas United",
-   "location": "Atlanta, GA",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Account Management",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "client relations",
-    "communication",
-    "organization",
-    "project coordination",
-    "monday.com"
-   ],
-   "summary": "Supports five to six agency client accounts, backs up the account manager, relays client feedback, and coordinates timely delivery of creative assets.",
-   "url": "https://jobs.lever.co/ideasunited/34ef2606-05a5-4c43-89ff-cc282eecee64",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:37Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:12:19Z"
   },
   {
    "title": "Business Operations Associate",
@@ -3524,30 +2614,6 @@
    "sponsorship": "Not stated",
    "checked": "2026-12-05",
    "checkedAt": "2026-12-05T11:14:37Z"
-  },
-  {
-   "title": "Policy & Public Affairs Associate",
-   "company": "Democracy Forward Foundation",
-   "location": "Washington, DC",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Public Policy",
-   "salaryMin": 72100,
-   "salaryMax": 72100,
-   "skills": [
-    "project management",
-    "writing",
-    "media monitoring",
-    "wordpress",
-    "mailchimp"
-   ],
-   "summary": "Manages policy communication projects, tracks press coverage, drafts newsletter and web content, and helps prepare board meetings.",
-   "url": "https://job-boards.greenhouse.io/democracyforward/jobs/5172924008",
-   "source": "Greenhouse",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:54Z"
   },
   {
    "title": "Project Management Intern (Summer 2027)",
@@ -3598,102 +2664,6 @@
    "checkedAt": "2026-12-05T11:14:54Z"
   },
   {
-   "title": "Summer 2027: Supply Chain Intern",
-   "company": "Amplify",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Logistics/Supply Chain",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "supply chain",
-    "procurement",
-    "excel",
-    "inventory",
-    "tableau"
-   ],
-   "summary": "Remote 10-week internship supporting procurement, vendor management, inventory reporting and fulfillment for a K-12 edtech company; for returning students.",
-   "url": "https://jobs.ashbyhq.com/amplify/143c8ccc-69ce-4141-bcfe-0bc553ea49b4",
-   "source": "Ashby",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:54Z"
-  },
-  {
-   "title": "Summer 2027: Corporate Strategy Intern",
-   "company": "Amplify",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Business",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "market research",
-    "strategy",
-    "financial analysis",
-    "presentation",
-    "research"
-   ],
-   "summary": "Remote summer internship ($35/hour) doing market landscape analysis and investment cases; for graduate students returning in fall 2027.",
-   "url": "https://jobs.ashbyhq.com/amplify/9d58173f-3112-4c03-b393-3c2dab4c1e20",
-   "source": "Ashby",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:54Z"
-  },
-  {
-   "title": "Summer 2027: Customer Experience Intern",
-   "company": "Amplify",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Customer Success",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "customer research",
-    "surveys",
-    "user testing",
-    "communication",
-    "journey mapping"
-   ],
-   "summary": "Remote summer internship ($25/hour) gathering customer feedback, running surveys and user tests, and building journey maps; for returning undergraduates.",
-   "url": "https://jobs.ashbyhq.com/amplify/cb658439-f141-451e-9949-8651dc8c549d",
-   "source": "Ashby",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:54Z"
-  },
-  {
-   "title": "Product Management Summer Internship",
-   "company": "Popmenu",
-   "location": "Atlanta, GA",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Product Management",
-   "salaryMin": 37440,
-   "salaryMax": 37440,
-   "skills": [
-    "apis",
-    "sql",
-    "agile",
-    "user stories",
-    "communication"
-   ],
-   "summary": "Eight-week in-person intern helping product managers on restaurant-tech API and POS integrations, writing user stories and validating data.",
-   "url": "https://jobs.lever.co/popmenu/1b7606be-975b-48ad-b6ec-c44008c037d7",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:54Z"
-  },
-  {
    "title": "Business Development Representative",
    "company": "OneTrust",
    "location": "Atlanta, GA",
@@ -3738,8 +2708,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/ae648c1a-0973-440e-902d-cc41dc60f52f",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:54Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:12:19Z"
   },
   {
    "title": "Summer 2027: Finance Intern",
@@ -3762,8 +2732,126 @@
    "url": "https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-05",
-   "checkedAt": "2026-12-05T11:14:54Z"
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:12:19Z"
+  },
+  {
+   "title": "Associate Product Manager (College Grad 2027)",
+   "company": "Solace",
+   "location": "Redwood City, CA or Remote (US)",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Product Management",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "product management",
+    "communication",
+    "attention to detail",
+    "cross-functional collaboration"
+   ],
+   "summary": "New-grad APM at a patient-advocacy health startup, working with engineers, designers and clinicians to ship features on schedule.",
+   "url": "https://jobs.ashbyhq.com/solace/ee8ee239-ad20-4c1e-868d-3357799589ea",
+   "source": "Ashby",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:19:07Z"
+  },
+  {
+   "title": "Associate Software Engineer (College Grad 2027)",
+   "company": "Solace",
+   "location": "Redwood City, CA or Remote (US)",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Software Engineering",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "typescript",
+    "python",
+    "data structures",
+    "algorithms",
+    "react"
+   ],
+   "summary": "For Dec 2026 to June 2027 grads: write production code early and own features from design to deployment at a health startup.",
+   "url": "https://jobs.ashbyhq.com/solace/db008474-d93e-41a7-939e-8d5825eb0d0f",
+   "source": "Ashby",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:19:07Z"
+  },
+  {
+   "title": "Summer 2027 Provident Entertainment Marketing Internship",
+   "company": "Sony Music Entertainment",
+   "location": "Nashville, TN (Franklin office)",
+   "workStyle": "On-site",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Marketing",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "marketing",
+    "digital strategy",
+    "event planning",
+    "social media"
+   ],
+   "summary": "Paid label-marketing internship: pitch campaign ideas, help with media and digital plans, and support artist shows and events.",
+   "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966017002",
+   "source": "Greenhouse",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:19:39Z"
+  },
+  {
+   "title": "Health Center Associate - Gwinnett",
+   "company": "Planned Parenthood Southeast",
+   "location": "Lawrenceville, GA (Atlanta metro)",
+   "workStyle": "On-site",
+   "type": "Full-time",
+   "level": "Early career (1-2 yrs)",
+   "field": "Healthcare",
+   "salaryMin": 52000,
+   "salaryMax": 52000,
+   "skills": [
+    "electronic health records",
+    "patient intake",
+    "vital signs",
+    "lab testing",
+    "spanish"
+   ],
+   "summary": "Front-office, intake, medical assisting and lab support at a Gwinnett health center; $25/hour; asks for 2 years healthcare experience.",
+   "url": "https://jobs.lever.co/ppse/79f0b848-81de-4bb0-b5af-913ee3e061e2",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:20:28Z"
+  },
+  {
+   "title": "Health Center Associate - Savannah",
+   "company": "Planned Parenthood Southeast",
+   "location": "Savannah, GA",
+   "workStyle": "On-site",
+   "type": "Full-time",
+   "level": "Early career (1-2 yrs)",
+   "field": "Healthcare",
+   "salaryMin": 52000,
+   "salaryMax": 52000,
+   "skills": [
+    "electronic health records",
+    "patient intake",
+    "vital signs",
+    "lab testing",
+    "communication"
+   ],
+   "summary": "Supports clinicians with check-in, counseling, vitals, lab tests and room prep at a Savannah health center; $25/hour; 2 years healthcare experience.",
+   "url": "https://jobs.lever.co/ppse/d6485c8e-b6a1-4333-8546-f7aa7dbbb0e3",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T11:20:28Z"
   }
  ]
 }
