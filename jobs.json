@@ -1,12 +1,12 @@
 {
- "updated": "December 9, 2026",
- "updatedAt": "2026-12-09T11:35:57Z",
+ "updated": "December 10, 2026",
+ "updatedAt": "2026-12-10T11:19:53Z",
  "sources": [
   "Greenhouse",
   "Lever",
   "Ashby"
  ],
- "count": 118,
+ "count": 136,
  "jobs": [
   {
    "title": "Financial Analyst",
@@ -29,8 +29,8 @@
    "url": "https://job-boards.greenhouse.io/tegnainc/jobs/5140770007?gh_jid=5140770007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-09",
-   "checkedAt": "2026-12-09T11:17:27Z"
+   "checked": "2026-12-10",
+   "checkedAt": "2026-12-10T11:11:38Z"
   },
   {
    "title": "2027 Summer Marketing Internships",
@@ -770,7 +770,7 @@
    "source": "Lever",
    "sponsorship": "Not stated",
    "checked": "2026-12-09",
-   "checkedAt": "2026-12-09T11:13:47Z"
+   "checkedAt": "2026-12-09T16:52:00Z"
   },
   {
    "title": "Software Engineer, New Grad - Query Engines",
@@ -794,7 +794,7 @@
    "source": "Lever",
    "sponsorship": "Not stated",
    "checked": "2026-12-09",
-   "checkedAt": "2026-12-09T11:13:47Z"
+   "checkedAt": "2026-12-09T22:41:00Z"
   },
   {
    "title": "Software Engineer, New Grad",
@@ -914,8 +914,8 @@
    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-09",
-   "checkedAt": "2026-12-09T11:27:12Z"
+   "checked": "2026-12-10",
+   "checkedAt": "2026-12-10T11:12:52Z"
   },
   {
    "title": "Data Analyst / Associate Data Scientist",
@@ -1057,7 +1057,7 @@
    "source": "Ashby",
    "sponsorship": "Not stated",
    "checked": "2026-12-09",
-   "checkedAt": "2026-12-09T11:15:50Z"
+   "checkedAt": "2026-12-09T14:44:00Z"
   },
   {
    "title": "Summer 2027: Product Design Intern",
@@ -1727,8 +1727,8 @@
    "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5283228007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-09",
-   "checkedAt": "2026-12-09T11:30:55Z"
+   "checked": "2026-12-10",
+   "checkedAt": "2026-12-10T11:13:56Z"
   },
   {
    "title": "Assistant Superintendent (New Grad 2027)",
@@ -1943,8 +1943,8 @@
    "url": "https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853",
    "source": "Ashby",
    "sponsorship": "Not stated",
-   "checked": "2026-12-09",
-   "checkedAt": "2026-12-09T11:13:04Z"
+   "checked": "2026-12-10",
+   "checkedAt": "2026-12-10T01:46:00Z"
   },
   {
    "title": "Associate Product Manager (College Grad 2027)",
@@ -2061,8 +2061,8 @@
    "url": "https://jobs.lever.co/ppse/d6485c8e-b6a1-4333-8546-f7aa7dbbb0e3",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-09",
-   "checkedAt": "2026-12-09T11:14:07Z"
+   "checked": "2026-12-10",
+   "checkedAt": "2026-12-10T11:13:09Z"
   },
   {
    "title": "School Operations Assistant (Full-Time)",
@@ -2808,28 +2808,460 @@
    "checkedAt": "2026-12-09T11:29:59Z"
   },
   {
-   "title": "Analytics Internship 2027",
-   "company": "Hive Financial Systems",
+   "title": "Avionics Electrical Engineering Intern - Summer 2027",
+   "company": "Hermeus",
+   "location": "Atlanta, GA",
+   "workStyle": "On-site",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Engineering",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "c++",
+    "embedded systems",
+    "hardware integration",
+    "testing",
+    "wiring diagrams"
+   ],
+   "summary": "Design, test and integrate avionics hardware and software for hypersonic aircraft; pays $25-33/hour; U.S. person requirement for export-controlled work.",
+   "url": "https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-02",
+   "checkedAt": "2026-12-02T11:06:00Z"
+  },
+  {
+   "title": "Software Engineer Intern - 2027 Summer",
+   "company": "Sonatype",
    "location": "Atlanta, GA",
    "workStyle": "Hybrid",
    "type": "Internship",
    "level": "Internship",
-   "field": "Data Analytics",
+   "field": "Software",
    "salaryMin": null,
    "salaryMax": null,
+   "skills": [
+    "java",
+    "python",
+    "javascript",
+    "open source",
+    "research"
+   ],
+   "summary": "Paid 12-week internship ($30/hour) researching how languages and open-source dependencies are built, three days a week in the Atlanta office.",
+   "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-05",
+   "checkedAt": "2026-12-05T19:33:00Z"
+  },
+  {
+   "title": "Entry Level Business Development Representative",
+   "company": "Bisnow",
+   "location": "Dallas, TX",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Sales",
+   "salaryMin": 50000,
+   "salaryMax": 55000,
+   "skills": [
+    "sales",
+    "prospecting",
+    "salesforce",
+    "communication",
+    "relationship building"
+   ],
+   "summary": "Sell event sponsorships and media to commercial real estate marketers, with training and a path to Business Manager; July 2027 start.",
+   "url": "https://jobs.lever.co/bisnow/385c422b-084e-4cf1-a0d7-510a8eaa5790",
+   "source": "Lever",
+   "sponsorship": "Not offered",
+   "checked": "2026-12-01",
+   "checkedAt": "2026-12-01T13:44:00Z"
+  },
+  {
+   "title": "Entry Level Business Development Representative",
+   "company": "Bisnow",
+   "location": "Los Angeles, CA",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Sales",
+   "salaryMin": 50000,
+   "salaryMax": 55000,
+   "skills": [
+    "sales",
+    "prospecting",
+    "salesforce",
+    "communication",
+    "relationship building"
+   ],
+   "summary": "Training-first sales role booking client meetings and selling commercial real estate event sponsorships from the Santa Monica office; July 2027 start.",
+   "url": "https://jobs.lever.co/bisnow/2a65009b-2469-4860-9733-8d94e085947d",
+   "source": "Lever",
+   "sponsorship": "Not offered",
+   "checked": "2026-12-05",
+   "checkedAt": "2026-12-05T10:30:00Z"
+  },
+  {
+   "title": "Entry Level Business Development Representative",
+   "company": "Bisnow",
+   "location": "Miami, FL",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Sales",
+   "salaryMin": 50000,
+   "salaryMax": 55000,
+   "skills": [
+    "sales",
+    "prospecting",
+    "salesforce",
+    "communication",
+    "relationship building"
+   ],
+   "summary": "Prospect and build relationships with commercial real estate clients, selling sponsorships and media products; uncapped monthly bonuses, July 2027 start.",
+   "url": "https://jobs.lever.co/bisnow/43fe347e-4763-4065-9c7f-68958ec53fce",
+   "source": "Lever",
+   "sponsorship": "Not offered",
+   "checked": "2026-12-04",
+   "checkedAt": "2026-12-04T08:25:00Z"
+  },
+  {
+   "title": "Volunteer Coordinator",
+   "company": "World Relief",
+   "location": "Austin, TX",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Nonprofit",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "volunteer management",
+    "communication",
+    "project management",
+    "microsoft office",
+    "leadership"
+   ],
+   "summary": "Run the Austin volunteer program for a refugee-serving nonprofit, from recruitment and training to recognition; pays $23-25/hour.",
+   "url": "https://jobs.lever.co/wr/7691ecf6-ae9f-4730-ba46-412d067c365d",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-05",
+   "checkedAt": "2026-12-05T20:32:00Z"
+  },
+  {
+   "title": "Youth Clubs Coordinator",
+   "company": "World Relief",
+   "location": "Chicago, IL",
+   "workStyle": "On-site",
+   "type": "Part-time",
+   "level": "Entry",
+   "field": "Education",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "youth programs",
+    "event planning",
+    "volunteer management",
+    "record keeping",
+    "communication"
+   ],
+   "summary": "Part-time, limited-term role leading after-school and summer clubs for immigrant and refugee youth; pays $23.75-25/hour.",
+   "url": "https://jobs.lever.co/wr/85b51b69-df8e-4cda-8432-0ac47b6169dd",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-01",
+   "checkedAt": "2026-12-01T13:56:00Z"
+  },
+  {
+   "title": "Health & Wellness Coordinator",
+   "company": "World Relief",
+   "location": "Richland, WA",
+   "workStyle": "Hybrid",
+   "type": "Part-time",
+   "level": "Entry",
+   "field": "Healthcare",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "case management",
+    "client assessment",
+    "documentation",
+    "microsoft office",
+    "communication"
+   ],
+   "summary": "Part-time, limited-term coordinator screening clients and building self-sufficiency plans with local resources; pays $21.85/hour.",
+   "url": "https://jobs.lever.co/wr/c5f24d20-be9c-4de0-9fbe-210b162b2365",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-03",
+   "checkedAt": "2026-12-03T13:19:00Z"
+  },
+  {
+   "title": "Intern, Financial Analyst (Summer 2027)",
+   "company": "Allegiant Air",
+   "location": "Las Vegas, NV",
+   "workStyle": "On-site",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Finance",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "excel",
+    "financial modeling",
+    "data analysis",
+    "ms access",
+    "visual basic"
+   ],
+   "summary": "Support FP&A teams analyzing the airline's financial and operational performance with spreadsheet models and large data sets; pays $15-20/hour.",
+   "url": "https://jobs.lever.co/allegiantair/fd433f06-813b-4254-b549-5c69f4b5af10",
+   "source": "Lever",
+   "sponsorship": "Not offered",
+   "checked": "2026-12-02",
+   "checkedAt": "2026-12-02T22:02:00Z"
+  },
+  {
+   "title": "FP&A Intern (Summer 2027)",
+   "company": "Neighbor",
+   "location": "Lehi, UT",
+   "workStyle": "On-site",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Finance",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "excel",
+    "financial modeling",
+    "sql",
+    "tableau",
+    "powerpoint"
+   ],
+   "summary": "Twelve-week internship building forecasts, long-range plans and marketplace economics models, then presenting results to senior leadership.",
+   "url": "https://jobs.lever.co/neighbor/7ed377a8-69c3-4882-8b91-10ff6c891c50",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-04",
+   "checkedAt": "2026-12-04T21:33:00Z"
+  },
+  {
+   "title": "Index Analyst Intern (Summer 2027)",
+   "company": "Syntax",
+   "location": "New York, NY",
+   "workStyle": "Hybrid",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Finance",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "excel",
+    "python",
+    "vba",
+    "statistics",
+    "data analysis"
+   ],
+   "summary": "Help research, build and develop market indices at a financial data firm; pays $25/hour.",
+   "url": "https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe",
+   "source": "Lever",
+   "sponsorship": "Not offered",
+   "checked": "2026-12-08",
+   "checkedAt": "2026-12-08T21:52:00Z"
+  },
+  {
+   "title": "2027 Summer Internship - Data",
+   "company": "Duetti",
+   "location": "New York, NY",
+   "workStyle": "Hybrid",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Data",
+   "salaryMin": 48000,
+   "salaryMax": 67200,
    "skills": [
     "sql",
     "python",
     "pandas",
-    "dashboards",
-    "a/b testing"
+    "data analysis",
+    "communication"
    ],
-   "summary": "Summer 2027 intern at a Buckhead fintech lender analyzing lending data with SQL, Python and dashboards; in office four days a week.",
-   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007",
-   "source": "Greenhouse",
+   "summary": "Process and validate music royalty statements and build Python and SQL tools to automate ingestion; pay prorated from an annual base.",
+   "url": "https://jobs.lever.co/duetti/9db49695-8ec8-40ad-b780-c73bb4594567",
+   "source": "Lever",
    "sponsorship": "Not stated",
    "checked": "2026-12-09",
-   "checkedAt": "2026-12-09T11:31:07Z"
+   "checkedAt": "2026-12-09T11:36:00Z"
+  },
+  {
+   "title": "UX Researcher Intern, Rider Experience [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA",
+   "workStyle": "Hybrid",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Design",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "user research",
+    "surveys",
+    "statistics",
+    "sql",
+    "python"
+   ],
+   "summary": "Graduate-student internship studying rider experience risks before robotaxi city launches; pays $5,500-7,500 per month.",
+   "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-10",
+   "checkedAt": "2026-12-10T01:19:00Z"
+  },
+  {
+   "title": "UX Designer Intern [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA",
+   "workStyle": "Hybrid",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Design",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "figma",
+    "ux",
+    "visual design",
+    "prototyping",
+    "motion design"
+   ],
+   "summary": "Design robotaxi rider journeys across screens, lighting, audio and physical surfaces, then present concepts to leadership; pays $5,500-7,500 per month.",
+   "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-07",
+   "checkedAt": "2026-12-07T05:54:00Z"
+  },
+  {
+   "title": "Supply Chain AI Intern [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA",
+   "workStyle": "On-site",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Logistics",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "google sheets",
+    "sap",
+    "supply chain",
+    "data analysis",
+    "ai tools"
+   ],
+   "summary": "Master's or MBA internship turning supply chain, procurement and quality data into insights; pays $5,500-9,500 per month.",
+   "url": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-09",
+   "checkedAt": "2026-12-09T08:53:00Z"
+  },
+  {
+   "title": "Safety Reporting Intern [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA",
+   "workStyle": "Hybrid",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Data",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "python",
+    "sql",
+    "tableau",
+    "statistics",
+    "data analysis"
+   ],
+   "summary": "Graduate internship analyzing autonomous fleet and simulation safety data to build reports and dashboards; pays $5,500-9,500 per month.",
+   "url": "https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-02",
+   "checkedAt": "2026-12-02T00:52:00Z"
+  },
+  {
+   "title": "Data Science Intern [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA / Boston, MA",
+   "workStyle": "Hybrid",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Data",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "python",
+    "sql",
+    "machine learning",
+    "git",
+    "data visualization"
+   ],
+   "summary": "Use data to analyze autonomous vehicle performance or support simulation and safety metrics; open to bachelor's through PhD students; $6,500-9,500 monthly.",
+   "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-07",
+   "checkedAt": "2026-12-07T16:09:00Z"
+  },
+  {
+   "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
+   "company": "Zoox",
+   "location": "Foster City, CA",
+   "workStyle": "Hybrid",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Software",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "c++",
+    "java",
+    "linux",
+    "git",
+    "embedded systems"
+   ],
+   "summary": "Build services, tools, apps or embedded software for an autonomous vehicle fleet and present at a summer showcase; $6,500-9,500 monthly.",
+   "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-04",
+   "checkedAt": "2026-12-04T22:27:00Z"
+  },
+  {
+   "title": "AP Specialist",
+   "company": "GHJ Search and Staffing (for a client employer)",
+   "location": "Alpharetta, GA",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Early career (1-2 yrs)",
+   "field": "Accounting",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "accounts payable",
+    "excel",
+    "erp systems",
+    "reconciliation",
+    "vendor management"
+   ],
+   "summary": "Handle invoices, expense reports, payment runs and vendor reconciliations for an Alpharetta-area employer; two years of AP experience preferred.",
+   "url": "https://jobs.lever.co/ghj/29522118-3f1d-4ba9-9f51-dc146d68b605",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-10",
+   "checkedAt": "2026-12-10T11:19:41Z"
   }
  ]
 }
