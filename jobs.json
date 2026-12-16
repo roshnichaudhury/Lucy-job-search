@@ -1,12 +1,12 @@
 {
- "updated": "December 15, 2026",
- "updatedAt": "2026-12-15T11:17:02Z",
+ "updated": "December 16, 2026",
+ "updatedAt": "2026-12-16T11:21:06Z",
  "sources": [
   "Greenhouse",
   "Lever",
   "Ashby"
  ],
- "count": 156,
+ "count": 140,
  "jobs": [
   {
    "title": "Financial Analyst",
@@ -29,8 +29,8 @@
    "url": "https://job-boards.greenhouse.io/tegnainc/jobs/5140770007?gh_jid=5140770007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-15",
-   "checkedAt": "2026-12-15T11:11:07Z"
+   "checked": "2026-12-16",
+   "checkedAt": "2026-12-16T11:11:33Z"
   },
   {
    "title": "2027 Summer Marketing Internships",
@@ -222,53 +222,6 @@
    "checkedAt": "2026-12-14T11:11:47Z"
   },
   {
-   "title": "KIP Spring 2027 - Marketing Intern - Competitive Enterprise Institute",
-   "company": "Competitive Enterprise Institute (via Stand Together)",
-   "location": "Washington, DC",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Marketing",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "social media",
-    "email marketing",
-    "video editing",
-    "microsoft excel",
-    "website management"
-   ],
-   "summary": "Helps a think tank with social media, email marketing, video and podcast editing, website updates and promotional materials.",
-   "url": "https://jobs.lever.co/standtogether/b57f2be3-1bd6-4656-bbac-bd3c5251d870",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:11:47Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Finance and Accounting Intern - American Legislative Exchange Council",
-   "company": "American Legislative Exchange Council (via Stand Together)",
-   "location": "Arlington, VA",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Accounting",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "general ledger",
-    "month-end close",
-    "recordkeeping",
-    "budgeting"
-   ],
-   "summary": "Supports a nonprofit's CFO with daily accounting, general ledger upkeep, meeting registrations and periodic closing tasks.",
-   "url": "https://jobs.lever.co/standtogether/c34d2487-b73c-403b-8a57-3287c12cafe7",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:11:47Z"
-  },
-  {
    "title": "Sales Intern - Summer 2027",
    "company": "Tanium",
    "location": "Addison, TX",
@@ -313,8 +266,8 @@
    "url": "https://jobs.lever.co/standtogether/b61cbc51-8857-493a-bf85-3770062c08d8",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:11:47Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T20:41:00Z"
   },
   {
    "title": "Clinical Research Coordinator I/II/III Opportunities",
@@ -409,8 +362,8 @@
    "url": "https://jobs.lever.co/erg/e1c34ead-a5f9-4d6d-b686-7d347f2051ae",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:11:47Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T09:54:00Z"
   },
   {
    "title": "Entry Level Environmental Engineer/Scientist 2026/2027 Career Fair",
@@ -433,8 +386,8 @@
    "url": "https://jobs.lever.co/erg/a43d3070-1dda-4e92-894c-cb2ae7bd7c64",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:11:47Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T09:54:00Z"
   },
   {
    "title": "Collegiate Associates Program",
@@ -459,77 +412,6 @@
    "sponsorship": "Not stated",
    "checked": "2026-10-05",
    "checkedAt": "2026-10-05T01:17:00Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Programs Logistics Intern - Foundation for Economic Education",
-   "company": "Stand Together (Foundation for Economic Education)",
-   "location": "Remote (US) - Georgia-based team",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Education/Events",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "salesforce",
-    "zoom",
-    "spanish",
-    "registration pages",
-    "kpi tracking"
-   ],
-   "summary": "Plans and runs logistics for Spanish-language economics programs for students and educators across Latin America.",
-   "url": "https://jobs.lever.co/standtogether/92af3ee6-eef5-4620-9942-1b8269d5f690",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:11:47Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Digital Communications Intern - R Street Institute",
-   "company": "Stand Together (R Street Institute)",
-   "location": "Washington, DC",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Media/Content",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "canva",
-    "adobe creative cloud",
-    "wordpress",
-    "video editing",
-    "social media analytics"
-   ],
-   "summary": "Drafts social copy, edits video and graphics and publishes WordPress content for a public policy think tank's digital team.",
-   "url": "https://jobs.lever.co/standtogether/e9825a41-6736-42dc-af11-13b2ae661010",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:11:47Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Communications/Media Intern - Citizens Against Government Waste",
-   "company": "Stand Together (Citizens Against Government Waste)",
-   "location": "Washington, DC",
-   "workStyle": "Hybrid",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Media/Communications",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "media outreach",
-    "press releases",
-    "social media",
-    "media databases"
-   ],
-   "summary": "Assists the communications director with press inquiries, media outreach, press releases, social media and media contact lists.",
-   "url": "https://jobs.lever.co/standtogether/e5af5347-0887-41f5-8693-79a2d8299283",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:06Z"
   },
   {
    "title": "Operations Coordinator",
@@ -697,8 +579,8 @@
    "url": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:06Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T21:34:00Z"
   },
   {
    "title": "Software Engineer, New Grad - Query Engines",
@@ -818,8 +700,8 @@
    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-15",
-   "checkedAt": "2026-12-15T11:12:03Z"
+   "checked": "2026-12-16",
+   "checkedAt": "2026-12-16T11:13:55Z"
   },
   {
    "title": "Data Analyst / Associate Data Scientist",
@@ -844,77 +726,6 @@
    "sponsorship": "Not offered",
    "checked": "2026-09-19",
    "checkedAt": "2026-09-19T20:10:00Z"
-  },
-  {
-   "title": "Associate ServiceNow Developer",
-   "company": "AHEAD",
-   "location": "Atlanta, GA / Chicago, IL",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "Software Engineering",
-   "salaryMin": 80000,
-   "salaryMax": 88000,
-   "skills": [
-    "servicenow",
-    "enterprise service management",
-    "application development",
-    "problem-solving"
-   ],
-   "summary": "Completes a three-month ServiceNow training program, then builds solutions on client consulting projects.",
-   "url": "https://jobs.lever.co/thinkahead/a599a882-b8af-41b3-82d0-a72dc58524c7",
-   "source": "Lever",
-   "sponsorship": "Not offered",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:06Z"
-  },
-  {
-   "title": "Associate Observability Engineer",
-   "company": "AHEAD",
-   "location": "Atlanta, GA / Chicago, IL",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "IT / Infrastructure",
-   "salaryMin": 80000,
-   "salaryMax": 88000,
-   "skills": [
-    "python",
-    "java",
-    ".net",
-    "scripting",
-    "documentation"
-   ],
-   "summary": "Trains for three months in observability, then supports monitoring and reliability work on client projects.",
-   "url": "https://jobs.lever.co/thinkahead/fbeffe7b-b0d5-4158-91e4-30e09e5c4166",
-   "source": "Lever",
-   "sponsorship": "Not offered",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:06Z"
-  },
-  {
-   "title": "Associate Network Engineer",
-   "company": "AHEAD",
-   "location": "Atlanta, GA (also Chicago, Los Angeles, Dallas, Nashville)",
-   "workStyle": "Hybrid",
-   "type": "Full-time",
-   "level": "Entry",
-   "field": "IT / Infrastructure",
-   "salaryMin": 80000,
-   "salaryMax": 88000,
-   "skills": [
-    "networking",
-    "data centers",
-    "ccna",
-    "network+",
-    "security+"
-   ],
-   "summary": "Trains for three months in AHEAD's network practice, then works on client infrastructure projects with frequent travel.",
-   "url": "https://jobs.lever.co/thinkahead/ce3a5516-c17a-42de-ba8c-58fe091f59ef",
-   "source": "Lever",
-   "sponsorship": "Not offered",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:06Z"
   },
   {
    "title": "QA / Test Automation Engineer",
@@ -1078,8 +889,8 @@
    "url": "https://jobs.lever.co/greenlight/0cad9e47-c7e8-4ce6-8e62-9afb17a04ed0",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:06Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T20:41:00Z"
   },
   {
    "title": "Sales Development Representative (SDR)",
@@ -1104,30 +915,6 @@
    "sponsorship": "Not offered",
    "checked": "2026-12-14",
    "checkedAt": "2026-12-14T21:36:00Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Education Entrepreneurship Lab Intern",
-   "company": "Foundation for Economic Education (via Stand Together Fellowships)",
-   "location": "Georgia (Remote)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Education",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "writing",
-    "social media",
-    "education policy",
-    "google workspace",
-    "organization"
-   ],
-   "summary": "Part-time spring internship writing content and connecting with founders of new schools for an education nonprofit; open to students and recent graduates.",
-   "url": "https://jobs.lever.co/standtogether/86ebdcec-ebf6-4a32-96bb-9a0ee0f75bbe",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-15",
-   "checkedAt": "2026-12-15T01:05:00Z"
   },
   {
    "title": "Customer Operations & Logistics Coordinator, Tampa",
@@ -1200,30 +987,6 @@
    "sponsorship": "Not stated",
    "checked": "2026-10-13",
    "checkedAt": "2026-10-13T15:09:00Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Marketing and Communications Intern - Atlas Network",
-   "company": "Atlas Network (via Stand Together Fellowships)",
-   "location": "Arlington, VA",
-   "workStyle": "Hybrid",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Communications",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "social media",
-    "content writing",
-    "hubspot",
-    "web analytics",
-    "email marketing"
-   ],
-   "summary": "Part-time spring internship writing emails, social posts and blogs and tracking engagement for a nonprofit that supports think tanks.",
-   "url": "https://jobs.lever.co/standtogether/b073f8d5-799b-4402-96fc-ca2a0b0e1ecd",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:27Z"
   },
   {
    "title": "Associate Software Engineer - 2027 Start Dates",
@@ -1319,8 +1082,8 @@
    "url": "https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:27Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "Software Engineering Intern (Command & Control) - Spring/Summer 2027",
@@ -1343,8 +1106,8 @@
    "url": "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:27Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "2027 Supply Chain Intern",
@@ -1464,8 +1227,8 @@
    "url": "https://jobs.lever.co/hermeus/17a0b249-c6c4-4361-ab9c-1aa7c4472591",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:27Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T21:39:00Z"
   },
   {
    "title": "Manufacturing Engineering Intern - Spring/Summer 2027",
@@ -1488,32 +1251,8 @@
    "url": "https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:27Z"
-  },
-  {
-   "title": "Aprio 2028 Internship Application - Tax/Audit - Atlanta, GA",
-   "company": "Aprio",
-   "location": "Atlanta, GA",
-   "workStyle": "Hybrid",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Accounting",
-   "salaryMin": 68640,
-   "salaryMax": 68640,
-   "skills": [
-    "excel",
-    "tax preparation",
-    "audit",
-    "communication",
-    "attention to detail"
-   ],
-   "summary": "Tax or audit internship for accounting majors on a CPA track, assisting with returns, research, internal controls testing and documentation.",
-   "url": "https://jobs.lever.co/Aprio/4ee92227-eb0c-4cca-a353-434776218f8f",
-   "source": "Lever",
-   "sponsorship": "Not offered",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:27Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "Training and Experience Coordinator",
@@ -1559,8 +1298,8 @@
    "url": "https://job-boards.greenhouse.io/jencapinc/jobs/5198365007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-13",
-   "checkedAt": "2026-12-13T11:13:23Z"
+   "checked": "2026-12-16",
+   "checkedAt": "2026-12-16T11:18:59Z"
   },
   {
    "title": "2027 Summer News Intern | Multiple Locations",
@@ -1607,8 +1346,8 @@
    "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5283228007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-15",
-   "checkedAt": "2026-12-15T11:13:36Z"
+   "checked": "2026-12-16",
+   "checkedAt": "2026-12-16T11:19:50Z"
   },
   {
    "title": "Assistant Superintendent (New Grad 2027)",
@@ -1775,8 +1514,8 @@
    "url": "https://job-boards.greenhouse.io/onetrust/jobs/8315193",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-15",
-   "checkedAt": "2026-12-15T11:15:48Z"
+   "checked": "2026-12-16",
+   "checkedAt": "2026-12-16T11:20:05Z"
   },
   {
    "title": "Summer 2027: IT Services Intern",
@@ -1801,30 +1540,6 @@
    "sponsorship": "Not stated",
    "checked": "2026-11-28",
    "checkedAt": "2026-11-28T20:49:00Z"
-  },
-  {
-   "title": "Summer 2027: Finance Intern",
-   "company": "Amplify",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Finance",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "excel",
-    "financial modeling",
-    "budgeting",
-    "forecasting",
-    "sql"
-   ],
-   "summary": "Paid remote 10-week internship supporting budgeting, forecasting, variance analysis and financial models at a K-12 education company.",
-   "url": "https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853",
-   "source": "Ashby",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-13",
-   "checkedAt": "2026-12-13T08:56:00Z"
   },
   {
    "title": "Associate Product Manager (College Grad 2027)",
@@ -1893,8 +1608,8 @@
    "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966017002",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-13",
-   "checkedAt": "2026-12-13T11:13:53Z"
+   "checked": "2026-12-16",
+   "checkedAt": "2026-12-16T11:20:11Z"
   },
   {
    "title": "Health Center Associate - Gwinnett",
@@ -1989,8 +1704,8 @@
    "url": "https://jobs.lever.co/hermeus/445db430-6f81-41cf-847a-56a947afb936",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T02:21:00Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "Environmental, Health, and Safety (EHS) Intern - 2027",
@@ -2013,8 +1728,8 @@
    "url": "https://jobs.lever.co/hermeus/7a0408e7-700c-4206-85d6-62f71f625652",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:56Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "Marketing Coordinator, Fundraising Marketing Strategy",
@@ -2037,32 +1752,8 @@
    "url": "https://jobs.lever.co/standtogether/2c08560c-3c0e-44b4-b83b-e4888382d4b4",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:11Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Analytics Intern - Illinois Policy Institute",
-   "company": "Illinois Policy Institute (via Stand Together)",
-   "location": "Chicago, IL",
-   "workStyle": "Hybrid",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Data Analytics",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "python",
-    "r",
-    "data visualization",
-    "data cleaning",
-    "web scraping"
-   ],
-   "summary": "Spring internship with a stipend cleaning policy data, building visualizations and writing research reports in Python or R.",
-   "url": "https://jobs.lever.co/standtogether/2d8f9d0f-9218-4936-8f39-dfb729db830b",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:12:56Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T20:41:00Z"
   },
   {
    "title": "Partner Coordinator",
@@ -2085,8 +1776,8 @@
    "url": "https://jobs.lever.co/greenlight/30199ad2-f5c6-4a98-bfbd-68c175131bea",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:11Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T20:41:00Z"
   },
   {
    "title": "Product Designer, New Grad",
@@ -2109,8 +1800,8 @@
    "url": "https://jobs.lever.co/palantir/4c0fb3a1-8256-4d14-9a27-23727235752e",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:11Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:03:00Z"
   },
   {
    "title": "Test and Operations Engineering Intern - Spring/Summer 2027",
@@ -2133,8 +1824,8 @@
    "url": "https://jobs.lever.co/hermeus/d40446ee-40a9-4bb0-a3a8-a4a189b74630",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:33Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "Workplace Operations Specialist",
@@ -2185,78 +1876,6 @@
    "checkedAt": "2026-12-14T11:13:33Z"
   },
   {
-   "title": "KIP Spring 2027 - Communications Intern - Sutherland Institute",
-   "company": "Sutherland Institute (via Stand Together)",
-   "location": "Salt Lake City, UT or Remote (US)",
-   "workStyle": "Hybrid",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Communications",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "video editing",
-    "tiktok",
-    "adobe creative cloud",
-    "canva",
-    "wordpress"
-   ],
-   "summary": "Part-time spring internship with a $5,500 stipend producing TikTok videos, social graphics and newsletters for a policy podcast.",
-   "url": "https://jobs.lever.co/standtogether/8a9406fe-976b-4a66-98eb-6f41da365dfa",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:33Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Development and Fundraising Intern - Atlas Network",
-   "company": "Atlas Network (via Stand Together)",
-   "location": "Arlington, VA",
-   "workStyle": "Hybrid",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Nonprofit Fundraising",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "salesforce",
-    "crm",
-    "google suite",
-    "writing",
-    "organization"
-   ],
-   "summary": "Paid spring internship keeping donor records accurate and helping with donor letters, reports and fundraising events at a nonprofit.",
-   "url": "https://jobs.lever.co/standtogether/d4beb08c-b56d-4e76-9496-5b59ce3c7848",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:33Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Research Intern - Paragon Health Institute",
-   "company": "Paragon Health Institute (via Stand Together)",
-   "location": "Arlington, VA",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Health Policy",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "research",
-    "writing",
-    "policy analysis",
-    "note-taking",
-    "data compilation"
-   ],
-   "summary": "Paid spring health-policy internship researching Medicare and Medicaid issues, summarizing hearings and writing a short research paper.",
-   "url": "https://jobs.lever.co/standtogether/c7f72d66-cd23-4085-8b02-665793455aad",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:33Z"
-  },
-  {
    "title": "KAP 2027-2028 - Policy Staff Writer - Ballotpedia",
    "company": "Ballotpedia (via Stand Together)",
    "location": "Remote (US)",
@@ -2278,103 +1897,7 @@
    "source": "Lever",
    "sponsorship": "Not stated",
    "checked": "2026-12-15",
-   "checkedAt": "2026-12-15T09:14:00Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Marketing Intern - Media Research Center",
-   "company": "Media Research Center (via Stand Together)",
-   "location": "Reston, VA area (Virginia)",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Marketing",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "social media",
-    "writing",
-    "graphic design",
-    "email marketing",
-    "video clipping"
-   ],
-   "summary": "Paid on-site spring internship creating quote graphics, clipping event videos and supporting social and email marketing.",
-   "url": "https://jobs.lever.co/standtogether/85ba02b2-8854-40e2-b74a-91cd2bda1f33",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:51Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Coalitions Intern - Pacific Legal Foundation",
-   "company": "Pacific Legal Foundation (via Stand Together)",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Nonprofit / Policy",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "research",
-    "writing",
-    "outreach",
-    "organization",
-    "crm"
-   ],
-   "summary": "Remote part-time spring internship ($5,500 stipend) doing industry research, partner outreach and briefing materials for a legal nonprofit.",
-   "url": "https://jobs.lever.co/standtogether/b2fa7adc-21bf-4cca-a50b-d48d61970cbb",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:51Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Public Affairs Intern - American Legislative Exchange Council",
-   "company": "American Legislative Exchange Council (via Stand Together)",
-   "location": "Arlington, VA",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Public Relations",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "strategic communication",
-    "op-ed writing",
-    "outreach",
-    "public relations",
-    "video production"
-   ],
-   "summary": "Paid on-site spring internship supporting outreach campaigns, op-ed placement and report launches aimed at legislators and media.",
-   "url": "https://jobs.lever.co/standtogether/f65cb715-6532-430d-a2b3-71dfb25a3346",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:51Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Operations Intern - Foundation for Research on Equal Opportunity",
-   "company": "Foundation for Research on Equal Opportunity (via Stand Together)",
-   "location": "Washington, DC",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Operations",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "crm",
-    "scheduling",
-    "research",
-    "process documentation",
-    "organization"
-   ],
-   "summary": "Paid spring operations internship at a D.C. think tank covering donor database work, scheduling, research and process improvement; no experience needed.",
-   "url": "https://jobs.lever.co/standtogether/3fc7b908-e85d-40c1-bc0c-5faee783c87d",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:51Z"
+   "checkedAt": "2026-12-15T20:41:00Z"
   },
   {
    "title": "Entry-Level Occupational Safety and Health Data Analyst",
@@ -2397,8 +1920,8 @@
    "url": "https://jobs.lever.co/erg/26fdd838-c4ba-4538-825c-c16b36d18fe1",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:51Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T14:42:00Z"
   },
   {
    "title": "Project Assistant",
@@ -2421,8 +1944,8 @@
    "url": "https://jobs.lever.co/erg/3f03cb10-cd98-45d6-93db-f2aa99f64f4e",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:51Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T09:54:00Z"
   },
   {
    "title": "Junior Air Sensors Scientist / Environmental Monitoring Specialist",
@@ -2445,8 +1968,8 @@
    "url": "https://jobs.lever.co/erg/a3a475aa-be18-440c-9bc8-000200aeb963",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:13:51Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T09:54:00Z"
   },
   {
    "title": "Data Scientist I",
@@ -2493,32 +2016,8 @@
    "url": "https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:14:07Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Associate Policy Analyst Intern - National Taxpayers Union Foundation",
-   "company": "National Taxpayers Union Foundation (via Stand Together)",
-   "location": "Washington, DC or Remote (US)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Economics / Policy",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "research",
-    "writing",
-    "quantitative analysis",
-    "policy tracking",
-    "attention to detail"
-   ],
-   "summary": "Paid spring internship researching budget and tax policy, tracking legislation and drafting issue briefs; remote or in D.C.",
-   "url": "https://jobs.lever.co/standtogether/d9dd2700-19dc-46f5-9590-773634f55836",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:14:07Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "Network Operations Center Technician I - Monitoring Cell (Sensor)",
@@ -2565,8 +2064,8 @@
    "url": "https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:14:07Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "Expanded Learning Special Education Assistant",
@@ -2613,8 +2112,8 @@
    "url": "https://jobs.lever.co/viget/938c3301-b358-42e3-afff-123b97b6d290",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-15",
-   "checkedAt": "2026-12-15T00:38:00Z"
+   "checked": "2026-12-16",
+   "checkedAt": "2026-12-16T08:38:00Z"
   },
   {
    "title": "Entry Level Business Development Representative",
@@ -2661,8 +2160,8 @@
    "url": "https://jobs.lever.co/hermeus/b7babdb5-64ee-49ad-a193-918d6a31c462",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T16:44:00Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "Software Engineer Intern - 2027 Summer",
@@ -2686,7 +2185,7 @@
    "source": "Lever",
    "sponsorship": "Not stated",
    "checked": "2026-12-15",
-   "checkedAt": "2026-12-15T02:27:00Z"
+   "checkedAt": "2026-12-15T22:02:00Z"
   },
   {
    "title": "Entry Level Business Development Representative",
@@ -2925,8 +2424,8 @@
    "url": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:14:40Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T17:28:00Z"
   },
   {
    "title": "UX Designer Intern [Summer 2027]",
@@ -3073,78 +2572,6 @@
    "checkedAt": "2026-12-14T11:15:03Z"
   },
   {
-   "title": "KIP Spring 2027 - Federal Tax Policy Intern - Tax Foundation",
-   "company": "Tax Foundation (via Stand Together)",
-   "location": "Washington, DC",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Public Policy",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "research",
-    "data analysis",
-    "economics",
-    "python",
-    "communication"
-   ],
-   "summary": "Researches federal tax debates and helps score the revenue and distributional effects of proposed tax changes at a DC think tank.",
-   "url": "https://jobs.lever.co/standtogether/c87ec9fd-f427-40d1-848d-13cea614dffa",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:15:03Z"
-  },
-  {
-   "title": "Events Coordinator, Development Events & Experiences",
-   "company": "Stand Together",
-   "location": "Arlington, VA",
-   "workStyle": "On-site",
-   "type": "Full-time",
-   "level": "Early career (1-2 yrs)",
-   "field": "Events",
-   "salaryMin": 60000,
-   "salaryMax": 75000,
-   "skills": [
-    "event planning",
-    "vendor management",
-    "microsoft office",
-    "customer service",
-    "communication"
-   ],
-   "summary": "Plans and runs donor events from summits to small dinners, handling logistics, vendors and the guest experience; some travel.",
-   "url": "https://jobs.lever.co/standtogether/4c3ed814-206d-4c24-aaf7-d7e55d22f67f",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:15:03Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Training and Education Intern - Atlas Network",
-   "company": "Atlas Network (via Stand Together)",
-   "location": "Arlington, VA",
-   "workStyle": "Hybrid",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Education",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "canva",
-    "excel",
-    "salesforce",
-    "survey analysis",
-    "event planning"
-   ],
-   "summary": "Part-time intern maintaining online courses, organizing regional trainings, analyzing participant feedback and creating training materials.",
-   "url": "https://jobs.lever.co/standtogether/4544fd5a-2854-40db-9e4d-a3b7da8cad3a",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:15:03Z"
-  },
-  {
    "title": "Flight Software & GNC Intern - Summer 2027",
    "company": "Hermeus",
    "location": "Atlanta, GA",
@@ -3165,32 +2592,8 @@
    "url": "https://jobs.lever.co/hermeus/555263f6-c5ec-4489-ab07-1aea546b70e7",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:15:21Z"
-  },
-  {
-   "title": "KIP Spring 2027 - Programs & Events Intern - America's Future",
-   "company": "America's Future (via Stand Together)",
-   "location": "Washington, DC",
-   "workStyle": "On-site",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Events",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "event planning",
-    "communication",
-    "organization",
-    "salesforce",
-    "hubspot"
-   ],
-   "summary": "Supports a nonprofit's annual gala and DC events, managing guest lists and registrations and helping with fellowship programs.",
-   "url": "https://jobs.lever.co/standtogether/2880654f-d555-44e6-91fe-aee484184917",
-   "source": "Lever",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:15:21Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "Structures/Mechanical Engineering Intern - Spring/Fall 2027",
@@ -3213,8 +2616,8 @@
    "url": "https://jobs.lever.co/hermeus/60b5d40a-1065-4bd2-8c72-6b2fb69d4761",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:15:21Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T00:44:00Z"
   },
   {
    "title": "Family Case Management Case Associate",
@@ -3285,8 +2688,8 @@
    "url": "https://jobs.lever.co/Aprio/bd80e7d9-4f9d-4a70-9607-b07a9660848a",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:15:21Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T23:34:00Z"
   },
   {
    "title": "Summer 2027: Product Management Intern",
@@ -3357,8 +2760,8 @@
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5035360101",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-15",
-   "checkedAt": "2026-12-15T11:15:33Z"
+   "checked": "2026-12-16",
+   "checkedAt": "2026-12-16T11:15:01Z"
   },
   {
    "title": "Field Marketing Intern - Summer 2027",
@@ -3573,8 +2976,8 @@
    "url": "https://jobs.lever.co/datalabusa/bcbca84c-35b2-4d7d-aa9b-e3a0405e8cf3",
    "source": "Lever",
    "sponsorship": "Not offered",
-   "checked": "2026-12-14",
-   "checkedAt": "2026-12-14T11:18:20Z"
+   "checked": "2026-12-15",
+   "checkedAt": "2026-12-15T13:28:00Z"
   },
   {
    "title": "Applications & Analytics Intern",
@@ -3743,6 +3146,222 @@
    "sponsorship": "Not stated",
    "checked": "2026-09-30",
    "checkedAt": "2026-09-30T21:28:00Z"
+  },
+  {
+   "title": "Audit Associate",
+   "company": "Aprio",
+   "location": "Overland Park, KS",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Accounting",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "auditing",
+    "excel",
+    "financial statements",
+    "work papers",
+    "communication"
+   ],
+   "summary": "Entry-level auditor preparing work papers, adjusting trial balances and drafting financial statement reports; accounting degree and CPA eligibility required, some travel.",
+   "url": "https://jobs.lever.co/Aprio/c0d5a7fb-fee8-4d6f-be63-6d0a9fa93dde",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-16",
+   "checkedAt": "2026-12-16T11:15:13Z"
+  },
+  {
+   "title": "Bilingual Health Center Associate I",
+   "company": "Planned Parenthood Southeast",
+   "location": "Lawrenceville, GA",
+   "workStyle": "On-site",
+   "type": "Full-time",
+   "level": "Early career (1-2 yrs)",
+   "field": "Healthcare",
+   "salaryMin": 43680,
+   "salaryMax": 47840,
+   "skills": [
+    "spanish",
+    "patient intake",
+    "electronic health records",
+    "medical assisting",
+    "customer service"
+   ],
+   "summary": "English-Spanish clinic role in Gwinnett handling patient check-in, payments, vitals and lab support for clinicians; two years healthcare experience required.",
+   "url": "https://jobs.lever.co/ppse/45833ee1-b6bc-4517-b342-3bdf36dea366",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-11-20",
+   "checkedAt": "2026-11-20T20:41:00Z"
+  },
+  {
+   "title": "KAP 2027-2028 - Policy Researcher - Property and Environment Research Center",
+   "company": "Property and Environment Research Center (via Stand Together)",
+   "location": "Bozeman, MT (location flexible)",
+   "workStyle": "Remote",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Public Policy",
+   "salaryMin": 50000,
+   "salaryMax": 55000,
+   "skills": [
+    "policy research",
+    "writing",
+    "environmental policy",
+    "attention to detail",
+    "project management"
+   ],
+   "summary": "Koch Associate Program fellow tracking conservation and environmental policy, writing memos and briefs, and helping with testimony and fact-checking.",
+   "url": "https://jobs.lever.co/standtogether/cc17e529-ed05-492e-b08f-33eb8593e11a",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-12",
+   "checkedAt": "2026-12-12T17:54:00Z"
+  },
+  {
+   "title": "KAP 2027-2028 - Immigration Policy Analyst - America's Competitive Edge Initiative",
+   "company": "America's Competitive Edge Initiative (via Stand Together)",
+   "location": "Washington, DC",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Public Policy",
+   "salaryMin": 55000,
+   "salaryMax": 75000,
+   "skills": [
+    "policy research",
+    "writing",
+    "data analysis",
+    "excel",
+    "legislative tracking"
+   ],
+   "summary": "Year-long fellowship tracking immigration laws, rules and court rulings, researching visas and labor markets, and drafting memos and op-eds; 0-2 years experience.",
+   "url": "https://jobs.lever.co/standtogether/96b3978f-cad8-491f-b52a-9a0e4de0737d",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-11-25",
+   "checkedAt": "2026-11-25T11:55:00Z"
+  },
+  {
+   "title": "Avionics Manufacturing Engineering Intern - Spring 2027",
+   "company": "Hermeus",
+   "location": "Atlanta, GA",
+   "workStyle": "On-site",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Engineering",
+   "salaryMin": 62400,
+   "salaryMax": 72800,
+   "skills": [
+    "wiring harnesses",
+    "electrical schematics",
+    "cad",
+    "gd&t",
+    "technical writing"
+   ],
+   "summary": "Spring co-op reviewing avionics designs for manufacturability, building and testing subassemblies with technicians, and writing work instructions; U.S. person status required.",
+   "url": "https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-12",
+   "checkedAt": "2026-12-12T17:57:00Z"
+  },
+  {
+   "title": "D.C. News Reporter",
+   "company": "Bisnow",
+   "location": "Washington, DC",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Early career (1-2 yrs)",
+   "field": "Media",
+   "salaryMin": 70000,
+   "salaryMax": 85000,
+   "skills": [
+    "writing",
+    "reporting",
+    "news judgment",
+    "source building",
+    "commercial real estate"
+   ],
+   "summary": "Reporter covering Washington's commercial real estate scene with about eight stories a week plus morning briefs; two years business journalism experience.",
+   "url": "https://jobs.lever.co/bisnow/df321ba9-2080-4bac-91e5-d4d7ce425880",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-11-21",
+   "checkedAt": "2026-11-21T06:17:00Z"
+  },
+  {
+   "title": "Resettlement Coordinator (PIR Program)",
+   "company": "World Relief",
+   "location": "Durham, NC",
+   "workStyle": "Hybrid",
+   "type": "Part-time",
+   "level": "Early career (1-2 yrs)",
+   "field": "Nonprofit",
+   "salaryMin": 21840,
+   "salaryMax": 23920,
+   "skills": [
+    "case management",
+    "cross-cultural communication",
+    "microsoft office",
+    "google workspace",
+    "crm"
+   ],
+   "summary": "Part-time, 20 hours a week helping newly arrived refugees with housing, benefits, medical and school access; one year case management experience needed.",
+   "url": "https://jobs.lever.co/wr/88438239-e936-4d88-8500-6bc70af8863a",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-10-20",
+   "checkedAt": "2026-10-20T20:42:00Z"
+  },
+  {
+   "title": "Early-Career Research Scientist/Engineer - Aerosol & Environmental",
+   "company": "ERG",
+   "location": "Research Triangle Park, NC",
+   "workStyle": "On-site",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Science/Lab",
+   "salaryMin": 50000,
+   "salaryMax": 70000,
+   "skills": [
+    "laboratory",
+    "aerosol science",
+    "data analysis",
+    "quality assurance",
+    "microbiology"
+   ],
+   "summary": "Lab-based scientist or engineer supporting EPA aerosol and environmental research: running instruments, handling samples and data, and contributing to reports.",
+   "url": "https://jobs.lever.co/erg/ffa7e5a8-5d49-4608-a3b0-9a5ff07a3f0a",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-11-15",
+   "checkedAt": "2026-11-15T22:24:00Z"
+  },
+  {
+   "title": "Associate, Client Service, 2027",
+   "company": "AlphaSights",
+   "location": "New York, NY",
+   "workStyle": "On-site",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Business",
+   "salaryMin": 90000,
+   "salaryMax": 110000,
+   "skills": [
+    "client communication",
+    "negotiation",
+    "research",
+    "project management",
+    "ai tools"
+   ],
+   "summary": "New-grad associate connecting investment and consulting clients with industry experts, screening and negotiating with advisors; $80k base plus variable pay.",
+   "url": "https://job-boards.greenhouse.io/alphasightsresumedrop/jobs/7872296",
+   "source": "Greenhouse",
+   "sponsorship": "Not offered",
+   "checked": "2026-12-16",
+   "checkedAt": "2026-12-16T11:20:25Z"
   }
  ]
 }
