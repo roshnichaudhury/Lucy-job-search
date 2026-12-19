@@ -1,12 +1,12 @@
 {
- "updated": "December 18, 2026",
- "updatedAt": "2026-12-18T11:16:31Z",
+ "updated": "December 19, 2026",
+ "updatedAt": "2026-12-19T11:21:20Z",
  "sources": [
   "Greenhouse",
   "Lever",
   "Ashby"
  ],
- "count": 158,
+ "count": 160,
  "jobs": [
   {
    "title": "Financial Analyst",
@@ -29,8 +29,8 @@
    "url": "https://job-boards.greenhouse.io/tegnainc/jobs/5140770007?gh_jid=5140770007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T11:11:55Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:11:18Z"
   },
   {
    "title": "2027 Summer Marketing Internships",
@@ -242,8 +242,8 @@
    "url": "https://job-boards.greenhouse.io/tanium/jobs/8180996",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:12:21Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:12:25Z"
   },
   {
    "title": "Partnership Success Associate",
@@ -507,8 +507,8 @@
    "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7895902003",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:15:12Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:13:29Z"
   },
   {
    "title": "Software Engineer - New Grad",
@@ -700,8 +700,8 @@
    "url": "https://job-boards.greenhouse.io/c3ascend/jobs/8738917002",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:13:57Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:21:02Z"
   },
   {
    "title": "Data Analyst / Associate Data Scientist",
@@ -724,8 +724,8 @@
    "url": "https://job-boards.greenhouse.io/integra/jobs/5083082008",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:11:31Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:14:27Z"
   },
   {
    "title": "QA / Test Automation Engineer",
@@ -750,29 +750,6 @@
    "sponsorship": "Not stated",
    "checked": "2026-12-17",
    "checkedAt": "2026-12-17T11:11:20Z"
-  },
-  {
-   "title": "Product Design Intern - Summer 2027",
-   "company": "Patreon",
-   "location": "San Francisco, CA / New York, NY",
-   "workStyle": "Hybrid",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Design",
-   "salaryMin": null,
-   "salaryMax": null,
-   "skills": [
-    "visual design",
-    "interaction design",
-    "prototyping",
-    "user-centered design"
-   ],
-   "summary": "Design intern embedded in a product team to design and ship a creator-facing feature with a mentor.",
-   "url": "https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849",
-   "source": "Ashby",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:11:37Z"
   },
   {
    "title": "Summer 2027: Product Design Intern",
@@ -1082,8 +1059,8 @@
    "url": "https://jobs.lever.co/hermeus/d87ed913-affc-475e-b721-c5b5f11c3c7b",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:12:39Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:11:41Z"
   },
   {
    "title": "Software Engineering Intern (Command & Control) - Spring/Summer 2027",
@@ -1298,8 +1275,8 @@
    "url": "https://job-boards.greenhouse.io/jencapinc/jobs/5198365007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:13:43Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:12:25Z"
   },
   {
    "title": "2027 Summer News Intern | Multiple Locations",
@@ -1346,8 +1323,8 @@
    "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5283228007",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T11:12:49Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:12:48Z"
   },
   {
    "title": "Assistant Superintendent (New Grad 2027)",
@@ -1514,8 +1491,8 @@
    "url": "https://job-boards.greenhouse.io/onetrust/jobs/8315193",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T11:12:24Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:13:25Z"
   },
   {
    "title": "Summer 2027: IT Services Intern",
@@ -1608,8 +1585,8 @@
    "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966017002",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T11:12:21Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:21:02Z"
   },
   {
    "title": "Health Center Associate - Gwinnett",
@@ -1752,8 +1729,8 @@
    "url": "https://jobs.lever.co/standtogether/2c08560c-3c0e-44b4-b83b-e4888382d4b4",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:12:50Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:14:29Z"
   },
   {
    "title": "Partner Coordinator",
@@ -2664,8 +2641,8 @@
    "url": "https://jobs.lever.co/wr/e389b987-6a3d-4234-8008-573d050092db",
    "source": "Lever",
    "sponsorship": "Not stated",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:13:32Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:13:58Z"
   },
   {
    "title": "Audit Associate",
@@ -2690,30 +2667,6 @@
    "sponsorship": "Not stated",
    "checked": "2026-12-18",
    "checkedAt": "2026-12-18T11:12:21Z"
-  },
-  {
-   "title": "Summer 2027: Product Management Intern",
-   "company": "Amplify",
-   "location": "Remote (US)",
-   "workStyle": "Remote",
-   "type": "Internship",
-   "level": "Internship",
-   "field": "Product Management",
-   "salaryMin": 62400,
-   "salaryMax": 72800,
-   "skills": [
-    "communication",
-    "agile",
-    "jira",
-    "prioritization",
-    "analysis"
-   ],
-   "summary": "Supports an edtech company's product lifecycle from discovery and requirements to launch and post-launch analysis across web and mobile.",
-   "url": "https://jobs.ashbyhq.com/amplify/c95f690f-28af-42b1-8847-5dcf14c1155e",
-   "source": "Ashby",
-   "sponsorship": "Not stated",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:11:15Z"
   },
   {
    "title": "English Language Support Specialist",
@@ -2760,8 +2713,8 @@
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5035360101",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T11:16:19Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:14:42Z"
   },
   {
    "title": "Field Marketing Intern - Summer 2027",
@@ -2808,8 +2761,8 @@
    "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955350101",
    "source": "Greenhouse",
    "sponsorship": "Not stated",
-   "checked": "2026-12-17",
-   "checkedAt": "2026-12-17T11:11:35Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:14:53Z"
   },
   {
    "title": "Account Coordinator",
@@ -3360,8 +3313,8 @@
    "url": "https://job-boards.greenhouse.io/alphasightsresumedrop/jobs/7872296",
    "source": "Greenhouse",
    "sponsorship": "Not offered",
-   "checked": "2026-12-18",
-   "checkedAt": "2026-12-18T11:16:19Z"
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:13:47Z"
   },
   {
    "title": "Summer Analyst Intern (Launchpad Summer Internship 2027)",
@@ -3790,6 +3743,102 @@
    "sponsorship": "Not offered",
    "checked": "2026-12-18",
    "checkedAt": "2026-12-18T11:16:05Z"
+  },
+  {
+   "title": "Intern, Development - Systems & Data Integrity (Summer 2027)",
+   "company": "Southern Poverty Law Center",
+   "location": "Atlanta, GA",
+   "workStyle": "Hybrid",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Data",
+   "salaryMin": 38272,
+   "salaryMax": 38272,
+   "skills": [
+    "data validation",
+    "databases",
+    "documentation",
+    "attention to detail",
+    "problem-solving"
+   ],
+   "summary": "Summer intern for a civil-rights nonprofit's fundraising systems team, running data audits, validating records across systems, and documenting data flows. Apply by Dec 28.",
+   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002",
+   "source": "Greenhouse",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:13:22Z"
+  },
+  {
+   "title": "Underwriting Technician",
+   "company": "Berkshire Hathaway Homestate Companies",
+   "location": "Alpharetta, GA",
+   "workStyle": "Hybrid",
+   "type": "Full-time",
+   "level": "Entry",
+   "field": "Insurance",
+   "salaryMin": null,
+   "salaryMax": null,
+   "skills": [
+    "data entry",
+    "microsoft office",
+    "attention to detail",
+    "communication",
+    "basic math"
+   ],
+   "summary": "Support workers' compensation underwriters by reviewing submissions, entering policy data, processing changes, and corresponding with insurance agents.",
+   "url": "https://jobs.lever.co/bhhc/e1b51e1d-5d27-4e2f-a305-312421ee526e",
+   "source": "Lever",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:15:11Z"
+  },
+  {
+   "title": "GO Virtual Tutor (Spring 2027)",
+   "company": "GO Tutor Corps",
+   "location": "Remote (US)",
+   "workStyle": "Remote",
+   "type": "Part-time",
+   "level": "Entry",
+   "field": "Education",
+   "salaryMin": 37440,
+   "salaryMax": 41600,
+   "skills": [
+    "math tutoring",
+    "ela",
+    "online teaching",
+    "communication",
+    "reliability"
+   ],
+   "summary": "Part-time online tutor leading small groups of students in math or ELA on weekday daytime shifts; suited to current college students.",
+   "url": "https://job-boards.greenhouse.io/gotutorcorps/jobs/8920018002",
+   "source": "Greenhouse",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:16:09Z"
+  },
+  {
+   "title": "Accounting & Finance Internship - Summer 2027",
+   "company": "OpenSesame",
+   "location": "Remote (US)",
+   "workStyle": "Remote",
+   "type": "Internship",
+   "level": "Internship",
+   "field": "Finance",
+   "salaryMin": 41600,
+   "salaryMax": 41600,
+   "skills": [
+    "reconciliations",
+    "forecasting",
+    "accounts receivable",
+    "excel",
+    "ai tools"
+   ],
+   "summary": "Paid remote summer internship helping a SaaS company's finance team with reconciliations, collections, expenses and forecasting; includes an AI hackathon. Deadline Feb 14, 2027.",
+   "url": "https://job-boards.greenhouse.io/opensesame/jobs/8418223",
+   "source": "Greenhouse",
+   "sponsorship": "Not stated",
+   "checked": "2026-12-19",
+   "checkedAt": "2026-12-19T11:13:47Z"
   }
  ]
 }
